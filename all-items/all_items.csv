@@ -31,7 +31,7 @@ Scrubbing Bubbles Bathroom Cleaner,scrubbing_bubbles_bathroom_cleaner.jpg,Non-Fo
 Tide or Gain Laundry Detergent,tide_or_gain_laundry_detergent.jpg,Non-Foods,FALSE
 Maxwell House Ground Coffee,maxwell_house_ground_coffee.jpg,Grocery,FALSE
 Mike's Amazing Vegetable Oil,mikes_amazing_vegetable_oil.jpg,,FALSE
-Mutti Tomatoes,mutti_tomatoes.jpg,,FALSE
+Mutti Tomatoes,mutti_tomatoes.jpg,Grocery,FALSE
 Drizzilicious Drizzled Popcorn,drizzilicious_drizzled_popcorn.jpg,,FALSE
 Kashi Granola,kashi_granola.jpg,,FALSE
 Kellogg's Cereal-All,kelloggs_cerealall.jpg,Grocery,FALSE
@@ -688,7 +688,7 @@ Sabra Guacamole,sabra_guacamole.jpg,Deli,false
 GreenWise Granola,greenwise_granola.jpg,,false
 Truly Grass-Fed Irish Cheddar Wedge,truly_grassfed_irish_cheddar_wedge.jpg,,false
 Amy's Organic Refried Beans,amys_organic_refried_beans.jpg,,false
-Arden's Garden Fruit Juice,ardens_garden_fruit_juice.jpg,,false
+Arden's Garden Fruit Juice,ardens_garden_fruit_juice.jpg,Produce,false
 Healthfuls Dog Treats,healthfuls_dog_treats.jpg,,false
 Olibites Pitted Green Olives,olibites_pitted_green_olives.jpg,Grocery,false
 Chomp'ems Dog Chews,chompems_dog_chews.jpg,,false
@@ -2929,3 +2929,26 @@ Terra Vegetable or Plantain Chips,terra_vegetable_or_plantain_chips.jpg,Grocery,
 Vital Farms Brown Eggs,vital_farms_brown_eggs.jpg,Dairy,false
 "Jolly Rancher, Mamba, Werther's, or Riesen Candy",jolly_rancher_mamba_werthers_or_riesen_candy.jpg,Grocery,false
 Nabisco Cookies,nabisco_cookies.jpg,Grocery,false
+Coral Reef Juice Orange Juice,coral_reef_juice_orange_juice.jpg,Produce,false
+Dum-Dums Pops,dumdums_pops.jpg,Grocery,false
+Delectables Squeeze-Up Cat Treats,delectables_squeezeup_cat_treats.jpg,Pet,false
+Ka-Me Stir-Fry Noodles,kame_stirfry_noodles.jpg,Grocery,false
+Ka-Me Oyster Sauce,kame_oyster_sauce.jpg,Grocery,false
+Casa Martinez Salsa,casa_martinez_salsa.jpg,Grocery,false
+Ka-Me Hoisin Sauce,kame_hoisin_sauce.jpg,Grocery,false
+Pace Queso Dip,pace_queso_dip.jpg,Grocery,false
+Nissin Cup Noodles,nissin_cup_noodles.jpg,Grocery,false
+Mutti Pasta Sauce,mutti_pasta_sauce.jpg,Grocery,false
+Maranatha Almond Butter,maranatha_almond_butter.jpg,Grocery,false
+Crystal Deodorant,crystal_deodorant.jpg,Beauty & Personal Care,false
+Anchor Hocking Glass Food Storage Containers,anchor_hocking_glass_food_storage_containers.jpg,Housewares,false
+Baby Bubble Bubble Bath,baby_bubble_bubble_bath.jpg,Baby,false
+Candy Shop Cocoa Mix,candy_shop_cocoa_mix.jpg,Grocery,false
+Ka-Me Chinese Noodles,kame_chinese_noodles.jpg,Grocery,false
+Ka-Me Lo Mein Noodles,kame_lo_mein_noodles.jpg,Grocery,false
+Ka-Me Fish Sauce,kame_fish_sauce.jpg,Grocery,false
+Ka-Me Noodles,kame_noodles.jpg,Grocery,false
+Ka-Me Japanese Noodles,kame_japanese_noodles.jpg,Grocery,false
+Ka-Me Hot Mustard Sauce,kame_hot_mustard_sauce.jpg,Grocery,false
+Colombina Lollipops,colombina_lollipops.jpg,Grocery,false
+Mozzaritta Fior Di Latte Cheese in Water,,Deli,false
