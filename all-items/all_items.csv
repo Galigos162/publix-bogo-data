@@ -103,9 +103,9 @@ Made by James Chardonnay Wine,made_by_james_chardonnay_wine.jpg,Beer & Wine,FALS
 Marie Callender's Pot Pie,marie_callenders_pot_pie.jpg,Frozen Food,FALSE
 Nature Valley Granola,nature_valley_granola.jpg,Grocery,FALSE
 Veggie Wash Produce Wash,veggie_wash_produce_wash.jpg,,FALSE
-Brownie Brittle Thin & Crispy Brownie Snack,brownie_brittle_thin_crispy_brownie_snack.jpg,,FALSE
+Brownie Brittle Thin & Crispy Brownie Snack,brownie_brittle_thin_crispy_brownie_snack.jpg,Grocery,FALSE
 Kristin Ess Shampoo,kristin_ess_shampoo.jpg,,FALSE
-De Wafelbakkers Pancakes,de_wafelbakkers_pancakes.jpg,,FALSE
+De Wafelbakkers Pancakes,de_wafelbakkers_pancakes.jpg,Frozen Food,FALSE
 Electrolyte Drink Mix,electrolyte_drink_mix.jpg,,FALSE
 6-Pack Famosa Lager Beer,6pack_famosa_lager_beer.jpg,Beer & Wine,FALSE
 "Dragon Fruit, Yellow",dragon_fruit_yellow.jpg,,FALSE
@@ -158,7 +158,7 @@ Brawny Paper Towels,brawny_paper_towels.jpg,Non-Foods,FALSE
 Jelly Belly Jelly Beans,jelly_belly_jelly_beans.jpg,Grocery,FALSE
 Manischewitz Matzo Ball & Soup Mix,manischewitz_matzo_ball_soup_mix.jpg,,FALSE
 Temp Tee Whipped Cream Cheese,temp_tee_whipped_cream_cheese.jpg,,FALSE
-Godiva Chocolate Truffles,godiva_chocolate_truffles.jpg,,FALSE
+Godiva Chocolate Truffles,godiva_chocolate_truffles.jpg,Grocery,FALSE
 Publix White Mushrooms,publix_white_mushrooms.jpg,,FALSE
 Farmer Focus Chicken Party Wings,farmer_focus_chicken_party_wings.jpg,Meat,FALSE
 Eckrich Polska Kielbasa,eckrich_polska_kielbasa.jpg,Meat,FALSE
@@ -180,7 +180,7 @@ Hatfield Ham Steak,hatfield_ham_steak.jpg,Meat,FALSE
 Galbani Fresh Mozzarella Cheese,galbani_fresh_mozzarella_cheese.jpg,Deli,FALSE
 Good Foods Traditional Chunky Guacamole,good_foods_traditional_chunky_guacamole.jpg,Produce,FALSE
 Wendy's Chili,wendys_chili.jpg,Protein,FALSE
-Belgioioso Shredded Parmesan Cheese,belgioioso_shredded_parmesan_cheese.jpg,,FALSE
+Belgioioso Shredded Parmesan Cheese,belgioioso_shredded_parmesan_cheese.jpg,Deli,FALSE
 221 B.C. Organic Kombucha,221_bc_organic_kombucha.jpg,Produce,FALSE
 G.H. Cretors Popcorn,gh_cretors_popcorn.jpg,Grocery,FALSE
 Herdez Salsa,herdez_salsa.jpg,,FALSE
@@ -698,7 +698,7 @@ Delallo Pasta,delallo_pasta.jpg,Grocery,false
 Evian Natural Spring Water,evian_natural_spring_water.jpg,Grocery,false
 Food for Life Bread,food_for_life_bread.jpg,,false
 Frick's Sliced Ham,fricks_sliced_ham.jpg,Meat,false
-Gold Medal Flour,gold_medal_flour.jpg,,false
+Gold Medal Flour,gold_medal_flour.jpg,Grocery,false
 Il Villaggio Piave Cheese,il_villaggio_piave_cheese.jpg,,false
 Jinx Bone Broth Stew Food for Dogs,jinx_bone_broth_stew_food_for_dogs.jpg,,false
 Mary's Gone Crackers Organic Crackers,marys_gone_crackers_organic_crackers.jpg,Grocery,false
@@ -865,7 +865,7 @@ Rel Sangria Wine,rel_sangria_wine.jpg,Beer & Wine,false
 Adictivo Doble Reposado Tequila,adictivo_doble_reposado_tequila.jpg,Liquor,false
 Supremo Shredded Cheese,supremo_shredded_cheese.jpg,,false
 La Abuela Flour Tortilla,la_abuela_flour_tortilla.jpg,,false
-Aloha Organic Protein Bar,aloha_organic_protein_bar.jpg,,false
+Aloha Organic Protein Bar,aloha_organic_protein_bar.jpg,Health & Nutrition,false
 Apple & Eve 100% Juice,apple_eve_100_juice.jpg,Grocery,false
 Birds Eye Voila! Skillet Meals,birds_eye_voila_skillet_meals.jpg,Frozen Food,false
 Blue Buffalo Dog Treats,blue_buffalo_dog_treats.jpg,Pet,false
@@ -920,7 +920,7 @@ Snapple Tea or Juice Drink,snapple_tea_or_juice_drink.jpg,Grocery,false
 Terra Chips,terra_chips.jpg,Grocery,false
 Thomas' Products,thomas_products.jpg,Grocery,false
 Tony's Chocolonely Chocolate Bar,tonys_chocolonely_chocolate_bar.jpg,Grocery,false
-Vita Classic Atlantic Nova Salmon,vita_classic_atlantic_nova_salmon.jpg,,false
+Vita Classic Atlantic Nova Salmon,vita_classic_atlantic_nova_salmon.jpg,Seafood,false
 Yankee Candle,yankee_candle.jpg,Non-Foods,false
 Yogi Organic Tea Bags,yogi_organic_tea_bags.jpg,Grocery,false
 Bonbon Bum Bubble Gum Pops,bonbon_bum_bubble_gum_pops.jpg,,false
@@ -988,7 +988,7 @@ Nissin Top Ramen Ramen Noodle Soup,nissin_top_ramen_ramen_noodle_soup.jpg,Grocer
 Smithfield Smoked Sausage,smithfield_smoked_sausage.jpg,,false
 Beano's Condiments,beanos_condiments.jpg,Deli,false
 Nerds Gummy Clusters,nerds_gummy_clusters.jpg,Grocery,false
-California Sun-Dry Sun Dried Tomatoes,california_sundry_sun_dried_tomatoes.jpg,,false
+California Sun-Dry Sun Dried Tomatoes,california_sundry_sun_dried_tomatoes.jpg,Produce,false
 Carando Meatballs,carando_meatballs.jpg,Meat,false
 Belgioioso Marinated Fresh Mozzarella Cheese,belgioioso_marinated_fresh_mozzarella_cheese.jpg,Deli,false
 Violife Just Like Cheese,violife_just_like_cheese.jpg,Produce,false
@@ -1245,7 +1245,7 @@ Caress Body Wash,caress_body_wash.jpg,Beauty & Personal Care,false
 Lysol Cleaners,lysol_cleaners.jpg,Non-Foods,false
 Sparkle Paper Towels,sparkle_paper_towels.jpg,Non-Foods,false
 Solo Plastic Cups,solo_plastic_cups.jpg,Non-Foods,false
-Gain Laundry Detergent,gain_laundry_detergent.jpg,,false
+Gain Laundry Detergent,gain_laundry_detergent.jpg,Non-Foods,false
 Handi-foil Pans,handifoil_pans.jpg,Housewares,false
 Smartfood Popcorn,smartfood_popcorn.jpg,Grocery,false
 Kraft Macaroni & Cheese,kraft_macaroni_cheese.jpg,Grocery,false
@@ -1292,7 +1292,7 @@ AMC Theatres Microwave Popcorn,amc_theatres_microwave_popcorn.jpg,Grocery,false
 Bloom Sparkling Energy Drink,bloom_sparkling_energy_drink.jpg,Grocery,false
 "Pillsbury Grands! Biscuits or Rolls, Crescents, or Cinni Stix",pillsbury_grands_biscuits_or_rolls_crescents_or_cinni_stix.jpg,Dairy,false
 Cake Pops,cake_pops.jpg,Bakery,false
-Publix Omeprazole Acid Reducer,publix_omeprazole_acid_reducer.jpg,,false
+Publix Omeprazole Acid Reducer,publix_omeprazole_acid_reducer.jpg,Health & Nutrition,false
 Reynolds Wrap Aluminum Foil,reynolds_wrap_aluminum_foil.jpg,Non-Foods,false
 Tide Rescue Laundry Stain Remover,tide_rescue_laundry_stain_remover.jpg,,false
 Yardley Bar Soap,yardley_bar_soap.jpg,,false
@@ -1418,7 +1418,7 @@ Daiya Pizza,daiya_pizza.jpg,Frozen Food,false
 Terrapin Ridge Farms Aioli,terrapin_ridge_farms_aioli.jpg,Grocery,false
 Daiya New York Style Cheesecake,daiya_new_york_style_cheesecake.jpg,,false
 Fire & Smoke Seasoning,fire_smoke_seasoning.jpg,Grocery,false
-Sylvania Light Bulbs,sylvania_light_bulbs.jpg,,false
+Sylvania Light Bulbs,sylvania_light_bulbs.jpg,Housewares,false
 Cracking Good Cheese Co. Cheddar Cheese,cracking_good_cheese_co_cheddar_cheese.jpg,Deli,false
 Cookie Pop Popcorn,cookie_pop_popcorn.jpg,Grocery,false
 Duke Cannon Products,duke_cannon_products.jpg,Beauty & Personal Care,false
@@ -2906,3 +2906,76 @@ Ka-Me Noodles,kame_noodles.jpg,Grocery,false
 Ka-Me Hot Mustard Sauce,kame_hot_mustard_sauce.jpg,Grocery,false
 Colombina Lollipops,colombina_lollipops.jpg,Grocery,false
 Hindu Tea,hindu_tea.jpg,Grocery,false
+Tim Hortons Ground Coffee,tim_hortons_ground_coffee.jpg,Grocery,false
+Ragu Pasta Sauce,ragu_pasta_sauce.jpg,Grocery,false
+Oroweat Bread,oroweat_bread.jpg,Grocery,false
+Krusteaz Pancake or Waffle Mix,krusteaz_pancake_or_waffle_mix.jpg,Grocery,false
+Kellogg's Frosted Mini-Wheats Cereal,kelloggs_frosted_miniwheats_cereal.jpg,Grocery,false
+Pop-Secret Ready to Eat Popcorn,popsecret_ready_to_eat_popcorn.jpg,Grocery,false
+Clio Greek Yogurt Bars,clio_greek_yogurt_bars.jpg,Dairy,false
+Oceanblue Professional Dietary Supplement,oceanblue_professional_dietary_supplement.jpg,Health & Nutrition,false
+Ferrero Rocher Chocolate Squares,ferrero_rocher_chocolate_squares.jpg,Grocery,false
+Turtles Bites Chocolate Candies,turtles_bites_chocolate_candies.jpg,Grocery,false
+Russell Stover Chocolates,russell_stover_chocolates.jpg,Grocery,false
+Cream Cheese Coffee Cake Bites,cream_cheese_coffee_cake_bites.jpg,Bakery,false
+Old El Paso Enchilada Sauce,old_el_paso_enchilada_sauce.jpg,Grocery,false
+Godiva Chocolate Bar,godiva_chocolate_bar.jpg,Grocery,false
+Nugo Protein Bar,nugo_protein_bar.jpg,Health & Nutrition,false
+Unreal Dark Chocolate Peanut Gems,unreal_dark_chocolate_peanut_gems.jpg,Grocery,false
+Sun Tropics Coco Rolls,sun_tropics_coco_rolls.jpg,Grocery,false
+Michaels of Brooklyn Pasta Sauce,michaels_of_brooklyn_pasta_sauce.jpg,Grocery,false
+Foster Farms Take Out Crispy Wings,foster_farms_take_out_crispy_wings.jpg,Meat,false
+Bumble Bee Premium White Chicken Chunks,bumble_bee_premium_white_chicken_chunks.jpg,Grocery,false
+Nature's Way Sambucus Lozenges,natures_way_sambucus_lozenges.jpg,Health & Nutrition,false
+Bacon Up Bacon Grease,bacon_up_bacon_grease.jpg,Grocery,false
+Yumi Organic Toddler Bar,yumi_organic_toddler_bar.jpg,Baby,false
+Nivea Men Products,nivea_men_products.jpg,Beauty & Personal Care,false
+Lovetta Cream,lovetta_cream.jpg,Grocery,false
+Tonnino Albacore Tuna Fillets,tonnino_albacore_tuna_fillets.jpg,Seafood,false
+Fromage Ami Mango Chutney,fromage_ami_mango_chutney.jpg,Deli,false
+Schmidt's Natural Deodorant,schmidts_natural_deodorant.jpg,Beauty & Personal Care,false
+Oats Overnight Shake,,Grocery,false
+Heali Cooling Therapeutic Tape,heali_cooling_therapeutic_tape.jpg,Health & Nutrition,false
+Pictsweet Farms Air Fryer Vegetables,pictsweet_farms_air_fryer_vegetables.jpg,Frozen Food,false
+Zambos Plantain Chips,zambos_plantain_chips.jpg,Grocery,false
+Katz Gluten Free Rugelech,katz_gluten_free_rugelech.jpg,Frozen Food,false
+Top Speedz Seed Crackers,top_speedz_seed_crackers.jpg,Deli,false
+Hennnings Cheddar Cheese,,Deli,false
+Belgioioso Crumbly Gorgonzola,belgioioso_crumbly_gorgonzola.jpg,Deli,false
+BioFreeze Pain Relief,biofreeze_pain_relief.jpg,Health & Nutrition,false
+Catalina Crunch Protein Snack Mix,catalina_crunch_protein_snack_mix.jpg,Protein,false
+Chosen Foods 100% Pure Avocado Oil Spray,chosen_foods_100_pure_avocado_oil_spray.jpg,Grocery,false
+Clay Shannon Cabernet Sauvignon Wine,clay_shannon_cabernet_sauvignon_wine.jpg,Beer & Wine,false
+Crest 3DWhitestrips Dental Whitening Kit,crest_3dwhitestrips_dental_whitening_kit.jpg,Beauty & Personal Care,false
+Dreamfarm Kitchen Tools & Gadgets,,Housewares,false
+Eight O'Clock Ground or Whole Bean Coffee,eight_oclock_ground_or_whole_bean_coffee.jpg,Grocery,false
+Godshall's Bacon,godshalls_bacon.jpg,Meat,false
+Kellogg's Special K Protein Meal Bars,kelloggs_special_k_protein_meal_bars.jpg,Grocery,false
+Kim Crawford Prosecco Wine,kim_crawford_prosecco_wine.jpg,Beer & Wine,false
+"Kinder Minis or Kinder Bueno Bites, Crunch, Butterfinger, Baby Ruth, 100 Grand Minis",kinder_minis_or_kinder_bueno_bites_crunch_butterfinger_baby_ruth_100_grand_minis.jpg,Grocery,false
+Louisa Toasted Ravioli or Mac & Cheese,louisa_toasted_ravioli_or_mac_cheese.jpg,Frozen Food,false
+Made by James Cabernet Sauvignon Wine,made_by_james_cabernet_sauvignon_wine.jpg,Beer & Wine,false
+Mucinex Cold & Fever Medicine,mucinex_cold_fever_medicine.jpg,Health & Nutrition,false
+Nestle Drumstick Sundae Cones or Lil' or Mini Drums Cones or Oreo Frozen Dairy Dessert Cones,nestle_drumstick_sundae_cones_or_lil_or_mini_drums_cones_or_oreo_frozen_dairy_dessert_cones.jpg,Frozen Food,false
+Nutrish Soup Bones Chew Bones or Dog Treats,nutrish_soup_bones_chew_bones_or_dog_treats.jpg,Pet,false
+Kernel Season's Flavored Popcorn Seasoning,kernel_seasons_flavored_popcorn_seasoning.jpg,Grocery,false
+Welly Bandages,welly_bandages.jpg,Health & Nutrition,false
+"Chameleon Organic Cold Brew Espresso Coffee, Concentrate",chameleon_organic_cold_brew_espresso_coffee_concentrate.jpg,Dairy,false
+Perdue Shortcuts Diced Chicken,perdue_shortcuts_diced_chicken.jpg,Meat,false
+Publix Holiday Wrapping Paper,publix_holiday_wrapping_paper.jpg,Housewares,false
+Schick Cartridges,schick_cartridges.jpg,Beauty & Personal Care,false
+Slim Jim Snack Sticks,slim_jim_snack_sticks.jpg,Meat,false
+"Stonewall Kitchen Jelly, Jam, or Marmalade",stonewall_kitchen_jelly_jam_or_marmalade.jpg,Grocery,false
+Sweet Nothings Acai Bowl,sweet_nothings_acai_bowl.jpg,Frozen Food,false
+Zephyrhills or Pure Life Water,zephyrhills_or_pure_life_water.jpg,Grocery,false
+Ecotools or Real Techniques Products,ecotools_or_real_techniques_products.jpg,Beauty & Personal Care,false
+Gayo Azul Edam Wedge Cheese,gayo_azul_edam_wedge_cheese.jpg,Deli,false
+Shaft's Serendipity Cheese,,Deli,false
+Dancing Peppers Salsa,dancing_peppers_salsa.jpg,Grocery,false
+Laclare Creamery Goat Cheese,laclare_creamery_goat_cheese.jpg,Deli,false
+Mineral Fusion Nail Polish,,Beauty & Personal Care,false
+College Inn Stock,college_inn_stock.jpg,Grocery,false
+Bloomfield Farms Brownie Mix,bloomfield_farms_brownie_mix.jpg,Grocery,false
+Bloomfield Farms Pancake and Waffle Mix,bloomfield_farms_pancake_and_waffle_mix.jpg,Grocery,false
+Bloomfield Farms Cake Mix,bloomfield_farms_cake_mix.jpg,Grocery,false
+10-Pack Sun Drop Citrus Soda,,Grocery,false
