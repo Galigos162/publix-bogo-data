@@ -82669,7 +82669,6 @@ zipcode,storenumber,name,address,city,state,shortname
 41222,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 41226,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 41226,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-41230,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 41232,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 41234,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 41238,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
@@ -82685,10 +82684,8 @@ zipcode,storenumber,name,address,city,state,shortname
 41257,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 41257,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 41260,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-41260,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 41263,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 41263,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-41264,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 41268,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 41268,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 41271,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
@@ -84537,14 +84534,12 @@ zipcode,storenumber,name,address,city,state,shortname
 42322,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42322,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42322,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42322,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42322,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
+42322,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42322,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42322,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
-42322,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42322,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
-42322,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42322,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42322,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42323,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42323,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42323,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -84556,14 +84551,14 @@ zipcode,storenumber,name,address,city,state,shortname
 42323,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42323,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42323,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42323,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42323,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42323,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42323,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42323,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42324,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42324,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42324,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42324,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
+42324,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42324,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42324,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42324,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
@@ -84571,15 +84566,15 @@ zipcode,storenumber,name,address,city,state,shortname
 42324,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42324,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42324,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42324,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42324,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42324,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42324,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42324,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42325,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42325,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42325,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42325,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42325,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
+42325,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42325,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42325,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42325,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
@@ -84588,8 +84583,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42325,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42325,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42325,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42325,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42325,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
-42325,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42326,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42326,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42326,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -84599,11 +84594,11 @@ zipcode,storenumber,name,address,city,state,shortname
 42326,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42326,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42326,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42326,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42326,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42326,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42326,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42326,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42326,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42326,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42326,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42327,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42327,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -84615,8 +84610,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42327,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42327,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42327,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42327,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42327,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42327,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42328,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42328,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42328,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -84629,8 +84624,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42328,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42328,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42328,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42328,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42328,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42328,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42328,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42330,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42330,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -84640,13 +84635,13 @@ zipcode,storenumber,name,address,city,state,shortname
 42330,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42330,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42330,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
-42330,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42330,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42330,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42330,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42330,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42330,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42330,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42330,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42330,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42332,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42332,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42332,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -84659,9 +84654,9 @@ zipcode,storenumber,name,address,city,state,shortname
 42332,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42332,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42332,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42332,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42332,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42332,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42332,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42332,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42333,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42333,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42333,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -84686,33 +84681,33 @@ zipcode,storenumber,name,address,city,state,shortname
 42337,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42337,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42337,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42337,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42337,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
+42337,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42337,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+42337,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42337,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42337,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
-42337,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
-42337,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42338,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42338,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42338,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42338,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42338,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42338,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42338,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42338,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42338,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42338,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42338,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42338,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42338,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-42338,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42338,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+42338,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42338,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42339,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42339,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 42339,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
+42339,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42339,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42339,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
-42339,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42339,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42339,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42339,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
@@ -84720,8 +84715,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42339,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42339,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42339,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
-42339,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42339,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42339,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42343,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42343,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42343,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -84740,8 +84735,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42344,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42344,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42344,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42344,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42344,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
+42344,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42344,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42344,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42344,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
@@ -84755,8 +84750,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42345,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42345,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 42345,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
-42345,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42345,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
+42345,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42345,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42345,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42345,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
@@ -84764,9 +84759,9 @@ zipcode,storenumber,name,address,city,state,shortname
 42345,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42345,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42345,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42345,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42345,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42345,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
-42345,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42347,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42347,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42347,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -84775,13 +84770,13 @@ zipcode,storenumber,name,address,city,state,shortname
 42347,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42347,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42347,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42347,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42347,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
+42347,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42347,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42347,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42347,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-42347,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42347,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42347,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42348,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42348,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42348,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -84820,8 +84815,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42350,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42350,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42350,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42350,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
-42350,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42350,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42350,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42351,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42351,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42351,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -84835,8 +84830,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42352,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42352,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42352,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42352,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42352,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+42352,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42352,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42352,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42352,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
@@ -84845,8 +84840,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42352,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42352,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42352,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42352,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42352,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42352,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42354,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42354,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42354,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -84859,8 +84854,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42354,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42354,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42354,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42354,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42354,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42354,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42354,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42355,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42355,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
@@ -84876,11 +84871,9 @@ zipcode,storenumber,name,address,city,state,shortname
 42356,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42356,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 42356,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42356,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42356,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
+42356,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42356,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
-42356,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42356,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42361,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42361,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42361,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -84892,8 +84885,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42361,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42361,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42361,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
-42361,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42361,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42361,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42361,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42361,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42366,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
@@ -84901,14 +84894,14 @@ zipcode,storenumber,name,address,city,state,shortname
 42366,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42366,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 42366,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
-42366,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42366,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+42366,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42366,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42366,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42366,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42366,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42366,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42366,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
+42366,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42366,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42366,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42367,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
@@ -84917,15 +84910,15 @@ zipcode,storenumber,name,address,city,state,shortname
 42367,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42367,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42367,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
-42367,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42367,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
+42367,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42367,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42367,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42367,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42367,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42367,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
-42367,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42367,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
+42367,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42367,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42368,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42368,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42368,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -84933,8 +84926,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42368,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42368,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42368,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42368,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42368,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42368,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42368,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42368,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42368,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
@@ -84953,14 +84946,14 @@ zipcode,storenumber,name,address,city,state,shortname
 42369,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42369,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42369,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42369,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
-42369,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42369,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42369,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42369,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42370,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42370,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42370,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
-42370,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 42370,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42370,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 42370,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42370,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42370,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
@@ -84970,21 +84963,21 @@ zipcode,storenumber,name,address,city,state,shortname
 42370,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42370,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42370,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
-42370,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
+42370,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42371,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42371,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42371,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 42371,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42371,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
-42371,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42371,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42371,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
+42371,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42371,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
+42371,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42371,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42371,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42371,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42371,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42371,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
+42371,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42371,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42372,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42372,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -84992,15 +84985,15 @@ zipcode,storenumber,name,address,city,state,shortname
 42372,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42372,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42372,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42372,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42372,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42372,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42372,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42372,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42372,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42372,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42372,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42372,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42372,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
-42372,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42374,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42374,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42374,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -85009,13 +85002,13 @@ zipcode,storenumber,name,address,city,state,shortname
 42374,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42374,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42374,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
-42374,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42374,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+42374,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42374,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42374,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42374,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42374,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
-42374,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42374,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42374,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42376,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42376,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42376,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -85043,8 +85036,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42378,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42378,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42378,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42378,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42378,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
+42378,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42378,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42404,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42404,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -85067,11 +85060,11 @@ zipcode,storenumber,name,address,city,state,shortname
 42408,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42408,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42408,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42408,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42408,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
-42408,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42408,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42408,1211,Hill Center at Belle Meade,4324 Harding Pike,Nashville,TN,Belle Meade
 42408,123,Bellevue Center,7604 Highway 70 S,Nashville,TN,Bellevue Center
+42408,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42409,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42409,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42409,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -85103,12 +85096,12 @@ zipcode,storenumber,name,address,city,state,shortname
 42411,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42411,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42411,123,Bellevue Center,7604 Highway 70 S,Nashville,TN,Bellevue Center
-42411,1211,Hill Center at Belle Meade,4324 Harding Pike,Nashville,TN,Belle Meade
 42411,1360,Bowie Commons,7014 City Center Way,Fairview,TN,Bowie Commons
+42411,1211,Hill Center at Belle Meade,4324 Harding Pike,Nashville,TN,Belle Meade
 42411,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
+42411,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42411,1133,Publix at Harpeth Village,8028 Highway 100,Nashville,TN,Harpeth Village
 42411,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42411,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42413,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42413,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42413,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -85118,11 +85111,11 @@ zipcode,storenumber,name,address,city,state,shortname
 42413,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42413,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42413,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42413,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42413,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42413,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42413,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42413,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42413,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
+42413,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42413,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42420,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42420,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -85153,10 +85146,10 @@ zipcode,storenumber,name,address,city,state,shortname
 42436,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42436,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42436,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42436,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42436,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42436,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42436,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42436,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
+42436,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42436,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42436,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42436,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
@@ -85189,23 +85182,23 @@ zipcode,storenumber,name,address,city,state,shortname
 42441,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42441,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42441,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42441,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42441,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42441,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42441,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42441,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42441,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42441,1211,Hill Center at Belle Meade,4324 Harding Pike,Nashville,TN,Belle Meade
 42442,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42442,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
+42442,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42442,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42442,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
-42442,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42442,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42442,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42442,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42442,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42442,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42442,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42442,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42442,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42442,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42442,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
@@ -85225,12 +85218,12 @@ zipcode,storenumber,name,address,city,state,shortname
 42445,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42445,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42445,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
+42445,123,Bellevue Center,7604 Highway 70 S,Nashville,TN,Bellevue Center
 42445,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42445,1211,Hill Center at Belle Meade,4324 Harding Pike,Nashville,TN,Belle Meade
-42445,123,Bellevue Center,7604 Highway 70 S,Nashville,TN,Bellevue Center
-42445,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42445,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
-42445,1133,Publix at Harpeth Village,8028 Highway 100,Nashville,TN,Harpeth Village
+42445,1360,Bowie Commons,7014 City Center Way,Fairview,TN,Bowie Commons
+42445,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42445,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42450,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42450,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -85240,9 +85233,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42450,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42450,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42450,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42450,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42450,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42450,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42450,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42451,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42451,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42451,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -85266,10 +85258,10 @@ zipcode,storenumber,name,address,city,state,shortname
 42453,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42453,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42453,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
-42453,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42453,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
-42453,1211,Hill Center at Belle Meade,4324 Harding Pike,Nashville,TN,Belle Meade
 42453,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
+42453,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42453,1211,Hill Center at Belle Meade,4324 Harding Pike,Nashville,TN,Belle Meade
 42453,123,Bellevue Center,7604 Highway 70 S,Nashville,TN,Bellevue Center
 42455,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42455,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
@@ -85292,14 +85284,12 @@ zipcode,storenumber,name,address,city,state,shortname
 42456,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42456,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42456,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42456,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
-42456,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42458,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42458,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42458,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42458,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42458,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42458,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
+42458,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42459,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42459,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42459,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
@@ -85324,15 +85314,15 @@ zipcode,storenumber,name,address,city,state,shortname
 42464,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42464,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 42464,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-42464,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42464,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
+42464,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42464,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42464,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42464,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42464,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42464,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42464,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42464,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
+42464,1732,Hill Center Greenwood,1111 Gallatin Ave,Nashville,TN,Hill Center
 42464,1298,Hill Center at Nashville West,6614 Charlotte Pike,Nashville,TN,Nashville West
 42464,1680,Capitol View,1010 Dr Martin L King Jr Blvd,Nashville,TN,Capitol View
 42464,1211,Hill Center at Belle Meade,4324 Harding Pike,Nashville,TN,Belle Meade
@@ -85351,10 +85341,10 @@ zipcode,storenumber,name,address,city,state,shortname
 42503,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42503,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42503,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+42503,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42503,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42503,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42503,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-42503,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42503,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
 42503,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
 42503,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -85369,18 +85359,17 @@ zipcode,storenumber,name,address,city,state,shortname
 42516,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42516,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
 42516,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
-42518,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42518,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42518,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42518,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
+42518,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42518,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
-42518,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42518,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
-42518,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+42518,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42518,1779,Foothills Mall,198 Foothills Mall,Maryville,TN,Foothills Mall
+42518,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42518,1713,Smoky Mountain Gateway,750 Winfield Dunn Pkwy Ste 100,Sevierville,TN,Smoky Mt. Gateway
 42518,1515,Valley Forge Shopping Center,2656 Parkway,Pigeon Forge,TN,Valley Forge S/C
-42518,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42519,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42519,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42519,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
@@ -85389,8 +85378,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42519,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42519,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
 42519,1779,Foothills Mall,198 Foothills Mall,Maryville,TN,Foothills Mall
-42519,1713,Smoky Mountain Gateway,750 Winfield Dunn Pkwy Ste 100,Sevierville,TN,Smoky Mt. Gateway
 42519,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+42519,1713,Smoky Mountain Gateway,750 Winfield Dunn Pkwy Ste 100,Sevierville,TN,Smoky Mt. Gateway
 42519,1515,Valley Forge Shopping Center,2656 Parkway,Pigeon Forge,TN,Valley Forge S/C
 42528,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42528,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
@@ -85430,8 +85419,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42541,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42544,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42544,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
-42544,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42544,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+42544,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42544,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42544,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
 42544,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
@@ -85443,13 +85432,13 @@ zipcode,storenumber,name,address,city,state,shortname
 42553,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42553,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42553,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42553,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42553,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+42553,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42553,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-42553,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
-42553,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42553,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+42553,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42553,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
+42553,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42553,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
 42565,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42565,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
@@ -85476,57 +85465,57 @@ zipcode,storenumber,name,address,city,state,shortname
 42567,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42567,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42567,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
-42567,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42567,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
+42567,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42567,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
 42602,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42602,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
-42602,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42602,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42602,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
-42602,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+42602,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42602,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42602,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
-42602,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
+42602,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42602,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
+42602,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
 42602,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42602,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
-42602,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
-42602,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42602,1268,Providence Commons,665 S Mount Juliet Rd,Mount Juliet,TN,Providence Commons
+42602,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42602,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42603,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
-42603,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42603,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
+42603,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42603,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42603,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42603,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
 42603,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
+42603,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42603,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42603,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42603,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42603,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42603,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42603,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42603,1779,Foothills Mall,198 Foothills Mall,Maryville,TN,Foothills Mall
-42603,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42603,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42603,1268,Providence Commons,665 S Mount Juliet Rd,Mount Juliet,TN,Providence Commons
 42629,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42629,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42629,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-42629,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42629,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
+42629,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42629,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42629,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42629,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
-42629,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
+42629,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42629,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42629,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
+42629,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42629,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42629,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42629,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42629,1268,Providence Commons,665 S Mount Juliet Rd,Mount Juliet,TN,Providence Commons
 42631,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
-42631,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42631,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
+42631,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42631,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
 42631,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42631,1779,Foothills Mall,198 Foothills Mall,Maryville,TN,Foothills Mall
@@ -85546,8 +85535,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42633,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42633,1713,Smoky Mountain Gateway,750 Winfield Dunn Pkwy Ste 100,Sevierville,TN,Smoky Mt. Gateway
 42633,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42633,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42633,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
+42633,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42633,1515,Valley Forge Shopping Center,2656 Parkway,Pigeon Forge,TN,Valley Forge S/C
 42634,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42634,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
@@ -85556,12 +85545,12 @@ zipcode,storenumber,name,address,city,state,shortname
 42634,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42634,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42634,1779,Foothills Mall,198 Foothills Mall,Maryville,TN,Foothills Mall
-42634,1713,Smoky Mountain Gateway,750 Winfield Dunn Pkwy Ste 100,Sevierville,TN,Smoky Mt. Gateway
 42634,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
+42634,1713,Smoky Mountain Gateway,750 Winfield Dunn Pkwy Ste 100,Sevierville,TN,Smoky Mt. Gateway
 42634,1515,Valley Forge Shopping Center,2656 Parkway,Pigeon Forge,TN,Valley Forge S/C
 42634,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42635,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42635,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
+42635,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42635,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
 42635,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
 42635,1779,Foothills Mall,198 Foothills Mall,Maryville,TN,Foothills Mall
@@ -85572,8 +85561,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42635,1543,Fairgrounds Plaza,2321 E Andrew Johnson Hwy,Greeneville,TN,Fairgrounds Plaza
 42635,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42638,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
-42638,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42638,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
+42638,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42638,1416,Northshore Town Center,2010 Town Center Blvd,Knoxville,TN,Northshore Twn Ctr
 42638,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42638,1779,Foothills Mall,198 Foothills Mall,Maryville,TN,Foothills Mall
@@ -85591,9 +85580,9 @@ zipcode,storenumber,name,address,city,state,shortname
 42642,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42642,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42642,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
-42642,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42642,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42642,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
+42642,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42642,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42642,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42642,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
@@ -85618,7 +85607,6 @@ zipcode,storenumber,name,address,city,state,shortname
 42649,1515,Valley Forge Shopping Center,2656 Parkway,Pigeon Forge,TN,Valley Forge S/C
 42649,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42649,1543,Fairgrounds Plaza,2321 E Andrew Johnson Hwy,Greeneville,TN,Fairgrounds Plaza
-42649,1356,Publix at Mouse Creek,635 Paul Huff Pkwy NW,Cleveland,TN,Mouse Creek Cr
 42653,1415,Publix at Turkey Creek,11656 Parkside Dr,Knoxville,TN,Turkey Creek
 42653,1418,University Commons,2429 University Commons Way,Knoxville,TN,University Commons
 42653,2106,Westerly Commons,13123 Kingston Pike,Farragut,TN,Westerly Commons
@@ -85649,21 +85637,21 @@ zipcode,storenumber,name,address,city,state,shortname
 42712,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42712,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42712,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42712,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
-42712,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42712,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42712,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
+42712,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+42712,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
+42712,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42712,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
-42712,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-42712,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42713,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42713,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42713,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42713,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42713,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-42713,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42713,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
-42713,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42713,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42713,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
+42713,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42713,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42713,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42713,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
@@ -85684,7 +85672,7 @@ zipcode,storenumber,name,address,city,state,shortname
 42715,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
 42715,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42715,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-42715,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+42715,1426,The Crossings,2324 Lebanon Pike,Nashville,TN,The Crossings
 42716,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42716,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42716,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -85699,14 +85687,14 @@ zipcode,storenumber,name,address,city,state,shortname
 42716,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42716,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42716,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42716,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
+42716,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42717,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
-42717,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42717,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
+42717,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42717,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42717,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42717,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42717,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42717,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42717,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42717,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42717,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
@@ -85724,33 +85712,32 @@ zipcode,storenumber,name,address,city,state,shortname
 42718,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42718,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42718,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42718,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42718,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
+42718,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42718,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42718,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
-42718,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42721,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42721,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42721,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42721,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42721,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42721,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42721,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42721,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
+42721,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42721,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
+42721,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42721,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
-42721,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42721,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42721,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-42721,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+42721,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42721,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+42721,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+42721,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42722,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42722,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42722,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42722,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42722,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42722,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42722,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42722,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42722,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42722,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42722,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
@@ -85761,8 +85748,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42722,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42724,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42724,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-42724,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42724,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+42724,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42724,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42724,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42724,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
@@ -85770,8 +85757,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42724,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42724,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42724,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42724,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42724,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42724,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42726,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42726,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42726,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -85786,7 +85773,7 @@ zipcode,storenumber,name,address,city,state,shortname
 42726,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42726,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42726,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
-42726,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
+42726,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42728,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42728,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42728,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
@@ -85795,8 +85782,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42728,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42728,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42728,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-42728,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42728,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42728,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42728,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42728,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42728,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
@@ -85806,14 +85793,14 @@ zipcode,storenumber,name,address,city,state,shortname
 42729,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42729,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42729,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42729,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42729,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
+42729,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42729,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-42729,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42729,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+42729,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42729,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
-42729,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42729,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+42729,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42729,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42729,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42729,182,Oakwood Commons,4670 Lebanon Pike,Hermitage,TN,Oakwood Commons
@@ -85835,17 +85822,17 @@ zipcode,storenumber,name,address,city,state,shortname
 42732,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42732,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42732,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-42732,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42732,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+42732,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42732,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42732,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42732,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42732,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42732,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42732,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-42732,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
+42732,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42732,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42732,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42732,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
-42732,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42732,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42733,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42733,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
@@ -85856,8 +85843,6 @@ zipcode,storenumber,name,address,city,state,shortname
 42733,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42733,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42733,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42733,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
-42733,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42740,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42740,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42740,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -85867,27 +85852,27 @@ zipcode,storenumber,name,address,city,state,shortname
 42740,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42740,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42740,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42740,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42740,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
+42740,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42740,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42740,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42740,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42740,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
-42741,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42741,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
-42741,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+42741,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42741,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42741,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
+42741,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42741,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42741,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42741,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-42741,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42741,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42741,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42741,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42741,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
+42741,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42741,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42741,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42741,1268,Providence Commons,665 S Mount Juliet Rd,Mount Juliet,TN,Providence Commons
+42741,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42742,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42742,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42742,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
@@ -85906,8 +85891,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42743,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42743,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42743,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-42743,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42743,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+42743,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42743,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42743,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42743,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
@@ -85920,8 +85905,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42743,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42746,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42746,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42746,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42746,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+42746,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42746,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42746,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42746,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -85929,8 +85914,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42746,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42746,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42746,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42746,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42746,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
+42746,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42746,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42746,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42748,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
@@ -85946,17 +85931,16 @@ zipcode,storenumber,name,address,city,state,shortname
 42748,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42748,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42748,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
-42748,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42749,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42749,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42749,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42749,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42749,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42749,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42749,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42749,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42749,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
-42749,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42749,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
+42749,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42749,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42749,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42749,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
@@ -85967,30 +85951,28 @@ zipcode,storenumber,name,address,city,state,shortname
 42753,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42753,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42753,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-42753,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42753,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+42753,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42753,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42753,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42753,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42753,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42753,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42753,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42753,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
-42753,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
-42753,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42754,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42754,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42754,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-42754,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42754,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+42754,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42754,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42754,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42754,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42754,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42754,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42754,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42754,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42754,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42754,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
+42754,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42754,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 42757,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42757,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -86003,10 +85985,10 @@ zipcode,storenumber,name,address,city,state,shortname
 42757,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42757,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42757,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42757,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42757,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
+42757,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42757,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42757,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42757,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42758,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42758,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42758,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -86015,7 +85997,6 @@ zipcode,storenumber,name,address,city,state,shortname
 42758,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42758,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42758,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42758,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42759,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42759,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42759,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
@@ -86034,15 +86015,15 @@ zipcode,storenumber,name,address,city,state,shortname
 42762,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42762,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42762,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
-42762,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42762,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-42762,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42762,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42762,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+42762,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
+42762,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+42762,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+42762,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
 42762,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
-42762,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42762,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 42762,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
+42762,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 42762,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42762,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42762,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
@@ -86054,24 +86035,24 @@ zipcode,storenumber,name,address,city,state,shortname
 42764,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 42764,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42764,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42764,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42764,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42764,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42764,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
 42764,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
 42764,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42764,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42764,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42764,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42765,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-42765,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42765,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-42765,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-42765,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+42765,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42765,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
+42765,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 42765,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
-42765,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42765,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42765,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
+42765,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
+42765,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42765,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
+42765,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42765,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
 42765,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42765,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
@@ -86101,11 +86082,11 @@ zipcode,storenumber,name,address,city,state,shortname
 42782,1033,Greensboro Village,1483 Nashville Pike,Gallatin,TN,Greensboro Village
 42782,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42782,1780,Newman's Crossing,1931 Long Hollow Pike,Gallatin,TN,Newman's Crossing
-42782,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42782,1634,The Shoppes at Eagle Point,1265 Interstate Dr Ste 111,Cookeville,TN,Eagle Point
+42782,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42782,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42782,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
-42782,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
+42782,1801,Hickory Ridge Shopping Center,445 Hwy 109 N,Lebanon,TN,Hickory Ridge
 42784,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42784,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 42784,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -86123,8 +86104,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42784,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 42788,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 42788,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-42788,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42788,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+42788,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 42788,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 42788,2020,White House Shops,453 Hwy 76,White House,TN,White House Shops
 42788,1739,The Shops at Windsong,211 Maharris Dr,Gallatin,TN,Shops at Windsong
@@ -86133,8 +86114,8 @@ zipcode,storenumber,name,address,city,state,shortname
 42788,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 42788,119,Indian Lake Marketplace,110 Indian Lake Blvd,Hendersonville,TN,Indian Lake
 42788,1141,Caldwell Square,460 Long Hollow Pike,Goodlettsville,TN,Caldwell Square
-42788,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42788,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
+42788,1175,Lebanon Center,1703 W Main St,Lebanon,TN,Lebanon Center
 42788,1220,Mt Juliet Village,11207 Lebanon Rd,Mount Juliet,TN,Mt Juliet Village
 43002,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43009,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -86175,8 +86156,8 @@ zipcode,storenumber,name,address,city,state,shortname
 43103,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43106,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43106,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-43106,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 43106,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+43106,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 43113,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43113,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 43115,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -86192,11 +86173,8 @@ zipcode,storenumber,name,address,city,state,shortname
 43119,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43119,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 43123,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-43123,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-43125,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43126,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43126,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-43126,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 43126,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 43128,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43128,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -86218,8 +86196,8 @@ zipcode,storenumber,name,address,city,state,shortname
 43143,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 43145,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43145,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-43145,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 43145,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+43145,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 43146,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43146,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 43146,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86228,7 +86206,6 @@ zipcode,storenumber,name,address,city,state,shortname
 43151,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 43151,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 43151,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-43152,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43153,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43153,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 43153,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86248,8 +86225,6 @@ zipcode,storenumber,name,address,city,state,shortname
 43164,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 43204,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43207,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-43212,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-43215,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43217,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43222,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43223,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -86257,15 +86232,15 @@ zipcode,storenumber,name,address,city,state,shortname
 43318,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43336,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 43343,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-43343,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 43343,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+43343,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 43357,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45001,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45001,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45001,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45001,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45001,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45001,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+45001,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45001,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45001,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45001,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
@@ -86299,13 +86274,13 @@ zipcode,storenumber,name,address,city,state,shortname
 45011,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45011,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45011,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45013,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45013,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45013,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45013,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45013,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45013,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45013,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45013,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45013,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45013,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45013,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45014,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -86314,8 +86289,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45014,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45014,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45014,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45014,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45014,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45014,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45014,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45015,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45015,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86366,45 +86341,40 @@ zipcode,storenumber,name,address,city,state,shortname
 45039,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45039,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45039,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45039,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45039,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45039,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45040,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45040,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45040,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45040,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45040,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45040,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45040,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45040,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45040,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45040,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45041,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45041,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-45041,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45041,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+45041,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45041,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+45041,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45041,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45041,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45041,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45041,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45042,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45042,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45042,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45042,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45044,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45044,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45044,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45044,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45044,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45044,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45044,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45044,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45044,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45044,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45050,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45050,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45050,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45050,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45050,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45050,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45050,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45051,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45051,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45051,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -86419,13 +86389,13 @@ zipcode,storenumber,name,address,city,state,shortname
 45052,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45052,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45052,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45052,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45052,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45052,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45052,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45052,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45053,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-45053,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45053,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+45053,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45053,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45053,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45053,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -86447,8 +86417,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45055,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45056,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45056,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45056,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45056,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+45056,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45056,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45056,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45056,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
