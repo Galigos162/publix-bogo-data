@@ -1,231 +1,260 @@
 name,imgSrc,categories,dealType,digitalCoupon,isSelected
-Folgers Ground Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/folgers_ground_coffee.jpg,Grocery,BOGO,,false
-Vlasic Pickles,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/vlasic_pickles.jpg,Grocery,BOGO,,false
+Muffins,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/muffins.jpg,Bakery,BOGO,,false
+Fiorucci Salami Nuggets,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fiorucci_salami_nuggets.jpg,Deli|Protein,BOGO,,false
+Keogh's Potato Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/keoghs_potato_chips.jpg,Deli,BOGO,,false
+Publix Hummus,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_hummus.jpg,Deli,BOGO,,false
+Belgioioso Fresh Mozzarella Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/belgioioso_fresh_mozzarella_cheese.jpg,Deli|Protein,BOGO,,false
+Ben & Jerry's Ice Cream,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ben_jerrys_ice_cream.jpg,Frozen Food,BOGO,,false
+Bertolli Skillet Meals,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bertolli_skillet_meals.jpg,Frozen Food|Protein,BOGO,,false
+Newman's Own Pizza,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/newmans_own_pizza.jpg,Frozen Food,BOGO,,false
+Birds Eye Vegetables,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/birds_eye_vegetables.jpg,Frozen Food,BOGO,,false
+International Delight Coffee Creamer,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/international_delight_coffee_creamer.jpg,Dairy,BOGO,,false
+Luigi's Real Italian Ice,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/luigis_real_italian_ice.jpg,Frozen Food,BOGO,,false
+Califia Farms Almondmilk,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/califia_farms_almondmilk.jpg,Dairy,BOGO,,false
+Kraft Shredded Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/kraft_shredded_cheese.jpg,Dairy,BOGO,,false
+Progresso Soup,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/progresso_soup.jpg,Grocery,BOGO,,false
+Gevalia Ground Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gevalia_ground_coffee.jpg,Grocery,BOGO,,false
+Duke's Mayonnaise,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/dukes_mayonnaise.jpg,Grocery,BOGO,,false
+Campbell's Cream of Soup,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/campbells_cream_of_soup.jpg,Grocery,BOGO,,false
+Del Monte Vegetables,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/del_monte_vegetables.jpg,Grocery,BOGO,,false
+Chosen Foods Classic Mayo,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/chosen_foods_classic_mayo.jpg,Grocery,BOGO,,false
 Pompeian Imported Olive Oil,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pompeian_imported_olive_oil.jpg,Grocery,BOGO,,false
-Ragu Pasta Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ragu_pasta_sauce.jpg,Grocery,BOGO,,false
-Kellogg's Frosted Mini-Wheats Cereal,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/kelloggs_frosted_miniwheats_cereal.jpg,Grocery,BOGO,,false
-Tim Hortons Ground Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tim_hortons_ground_coffee.jpg,Grocery,BOGO,Save $1.00 with digital coupon,false
-Thomas' English Muffins,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/thomas_english_muffins.jpg,Grocery,BOGO,,false
-Krusteaz Pancake or Waffle Mix,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/krusteaz_pancake_or_waffle_mix.jpg,Grocery,BOGO,,false
-Crystal Light Drink Mix,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/crystal_light_drink_mix.jpg,Grocery,BOGO,,false
-Oroweat Bread,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/oroweat_bread.jpg,Grocery,BOGO,,false
-Lay's Potato Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lays_potato_chips.jpg,Grocery,BOGO,,false
-Utz Potato Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/utz_potato_chips.jpg,Grocery,BOGO,,false
-Wiley Wallaby Licorice,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/wiley_wallaby_licorice.jpg,Grocery,BOGO,,false
-Pop-Secret Ready to Eat Popcorn,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/popsecret_ready_to_eat_popcorn.jpg,Grocery,BOGO,,false
-Freschetta Pizza,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/freschetta_pizza.jpg,Frozen Food,BOGO,,false
-Totino's Pizza Rolls,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/totinos_pizza_rolls.jpg,Frozen Food,BOGO,,false
-Yoplait Go-Gurt Yogurt,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/yoplait_gogurt_yogurt.jpg,Dairy,BOGO,,false
-Clio Greek Yogurt Bars,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/clio_greek_yogurt_bars.jpg,Dairy,BOGO,,false
-De Wafelbakkers Pancakes,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/de_wafelbakkers_pancakes.jpg,Frozen Food,BOGO,,false
-Fage Greek Strained Yogurt,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fage_greek_strained_yogurt.jpg,Dairy|Protein,BOGO,,false
-Mayfield Creamery Ice Cream,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mayfield_creamery_ice_cream.jpg,Frozen Food,BOGO,,false
-Starbucks Coffee Creamer,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/starbucks_coffee_creamer.jpg,Dairy,BOGO,,false
-Arm & Hammer Toothpaste,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/arm_hammer_toothpaste.jpg,Beauty & Personal Care,BOGO,,false
-Raw Essentials Dietary Supplements,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/raw_essentials_dietary_supplements.jpg,Health & Nutrition,BOGO,,false
-Invisible Glass Glass Cleaner,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/invisible_glass_glass_cleaner.jpg,Non-Foods,BOGO,,false
-Gain Laundry Detergent,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gain_laundry_detergent.jpg,Non-Foods,BOGO,,false
-Viva Paper Towels,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/viva_paper_towels.jpg,Non-Foods,BOGO,,false
-Cloralen Bleach,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cloralen_bleach.jpg,Non-Foods,BOGO,,false
-Persil Laundry Detergent,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/persil_laundry_detergent.jpg,Non-Foods,BOGO,,false
-Yankee Candle,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/yankee_candle.jpg,Non-Foods,BOGO,,false
-Rachael Ray Nutrish Dog Food,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/rachael_ray_nutrish_dog_food.jpg,Pet,BOGO,,false
-Purina One Cat Food,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/purina_one_cat_food.jpg,Pet,BOGO,,false
-Gerber Natural Baby Food,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gerber_natural_baby_food.jpg,Baby,BOGO,,false
-Wonder Bread,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/wonder_bread.jpg,Grocery,BOGO,,false
-Oceanblue Professional Dietary Supplement,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/oceanblue_professional_dietary_supplement.jpg,Health & Nutrition,BOGO,,false
-Vita Classic Atlantic Nova Salmon,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/vita_classic_atlantic_nova_salmon.jpg,Seafood|Protein,BOGO,,false
-GreenWise Vitamin C Gummies,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/greenwise_vitamin_c_gummies.jpg,Health & Nutrition,BOGO,,false
-Ferrero Rocher Chocolate Squares,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ferrero_rocher_chocolate_squares.jpg,Grocery,BOGO,,false
-Griff's Gourmet Toffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/griffs_gourmet_toffee.jpg,Grocery,BOGO,,false
-Turtles Bites Chocolate Candies,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/turtles_bites_chocolate_candies.jpg,Grocery,BOGO,,false
-6-Pack 7UP Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/6pack_7up_products.jpg,Grocery,BOGO,,false
-Glaceau Vitaminwater,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/glaceau_vitaminwater.jpg,Grocery,BOGO,,false
-Gia Russa Pasta Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gia_russa_pasta_sauce.jpg,Grocery,BOGO,,false
-Parm Crisps,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/parm_crisps.jpg,Deli|Protein,BOGO,,false
-Post Cereal-All,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/post_cerealall.jpg,Grocery,BOGO,,false
-Russell Stover Chocolates,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/russell_stover_chocolates.jpg,Grocery,BOGO,,false
-Godiva Chocolate Truffles,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/godiva_chocolate_truffles.jpg,Grocery,BOGO,,false
-Hellmann's Mayonnaise,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hellmanns_mayonnaise.jpg,Grocery,BOGO,,false
-Margaritaville Shrimp Appetizers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/margaritaville_shrimp_appetizers.jpg,Frozen Food,BOGO,,false
-Rice Select Rice,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/rice_select_rice.jpg,Grocery,BOGO,,false
-Texas Meat Company Marinated Chicken,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/texas_meat_company_marinated_chicken.jpg,Meat|Protein,BOGO,,false
-Just Bare Chicken Breast Fillets,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/just_bare_chicken_breast_fillets.jpg,Meat|Protein,BOGO,,false
-Carbone Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/carbone_sauce.jpg,Grocery,BOGO,,false
-Amazing Taste Seasoning Shakers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/amazing_taste_seasoning_shakers.jpg,Meat,BOGO,,false
-Rockit Apples,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/rockit_apples.jpg,Produce,BOGO,,false
-Fresh Express Chopped Kit,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fresh_express_chopped_kit.jpg,Produce,BOGO,,false
-Health-Ade Organic Kombucha,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/healthade_organic_kombucha.jpg,Produce,BOGO,,false
-Tropical Avocado,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tropical_avocado.jpg,Produce,BOGO,,false
-Fresh Express Salad Blends,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fresh_express_salad_blends.jpg,Produce,BOGO,,false
-Reser's Salads,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/resers_salads.jpg,Deli,BOGO,,false
-Cream Cheese Coffee Cake Bites,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cream_cheese_coffee_cake_bites.jpg,Bakery,BOGO,,false
-Mini Cupcakes,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mini_cupcakes.jpg,Bakery,BOGO,,false
-Cafe Bustelo Espresso Ground Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cafe_bustelo_espresso_ground_coffee.jpg,Grocery,BOGO,,false
-Rotel Tomatoes,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/rotel_tomatoes.jpg,Grocery,BOGO,,false
-Glaceau Smartwater,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/glaceau_smartwater.jpg,Grocery,BOGO,,false
-La Banderita Flour Tortillas,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/la_banderita_flour_tortillas.jpg,Grocery,BOGO,,false
-Sofresco Shot Ginger & Apple,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sofresco_shot_ginger_apple.jpg,Produce,BOGO,,false
-Old El Paso Taco Shells or Tortillas,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/old_el_paso_taco_shells_or_tortillas.jpg,Grocery,BOGO,,false
-"Pillsbury Grands! Biscuits or Rolls, Crescents, or Cinni Stix",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pillsbury_grands_biscuits_or_rolls_crescents_or_cinni_stix.jpg,Dairy,BOGO,,false
-Mission Tortilla Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mission_tortilla_chips.jpg,Grocery,BOGO,,false
-Good Foods Traditional Chunky Guacamole,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/good_foods_traditional_chunky_guacamole.jpg,Produce,BOGO,,false
-Westminster Bakers Co. Crackers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/westminster_bakers_co_crackers.jpg,Grocery,BOGO,,false
-Bolthouse Farms 100% Juice Smoothie,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bolthouse_farms_100_juice_smoothie.jpg,Produce,BOGO,,false
-Old El Paso Enchilada Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/old_el_paso_enchilada_sauce.jpg,Grocery,BOGO,,false
-Zico Coconut Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/zico_coconut_water.jpg,Grocery,BOGO,,false
-Petit Nectar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/petit_nectar.jpg,Grocery,BOGO,,false
-Galbani Fresh Mozzarella Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/galbani_fresh_mozzarella_cheese.jpg,Deli,BOGO,,false
-Bumble Bee Premium Chicken Breast,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bumble_bee_premium_chicken_breast.jpg,Grocery,BOGO,,false
-Wise Potato Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/wise_potato_chips.jpg,Grocery,BOGO,,false
-Pillsbury Pizza Crust,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pillsbury_pizza_crust.jpg,Dairy,BOGO,,false
-Siete Tortilla Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/siete_tortilla_chips.jpg,Grocery,BOGO,,false
-Snapple Tea or Juice Drink,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/snapple_tea_or_juice_drink.jpg,Grocery,BOGO,,false
-Belgioioso Shredded Parmesan Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/belgioioso_shredded_parmesan_cheese.jpg,Deli,BOGO,,false
-Bare Baked Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bare_baked_chips.jpg,Produce,BOGO,,false
-Joseph's Pita Bread,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/josephs_pita_bread.jpg,Deli,BOGO,,false
-WTRMLN WTR Hydration,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/wtrmln_wtr_hydration.jpg,Produce,BOGO,,false
-Sabra Hummus,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sabra_hummus.jpg,Deli,BOGO,,false
-Godiva Chocolate Bar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/godiva_chocolate_bar.jpg,Grocery,BOGO,,false
-Tabasco Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tabasco_sauce.jpg,Grocery,BOGO,,false
-Mano's Authentic Pita Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/manos_authentic_pita_chips.jpg,Deli,BOGO,,false
-Zico Pure Organic Coconut Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/zico_pure_organic_coconut_water.jpg,Produce,BOGO,,false
-Philly Gourmet Sandwich Steaks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/philly_gourmet_sandwich_steaks.jpg,Meat,BOGO,,false
-California Sun-Dry Sun Dried Tomatoes,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/california_sundry_sun_dried_tomatoes.jpg,Produce,BOGO,,false
-Hunt's Tomatoes or Tomato Sauce or Rotel Tomatoes,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hunts_tomatoes_or_tomato_sauce_or_rotel_tomatoes.jpg,Grocery,BOGO,,false
-Aloha Organic Protein Bar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/aloha_organic_protein_bar.jpg,Health & Nutrition,BOGO,,false
-Sundate Dates,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sundate_dates.jpg,Produce,BOGO,,false
-Nugo Protein Bar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/nugo_protein_bar.jpg,Health & Nutrition,BOGO,,false
-Unreal Dark Chocolate Peanut Gems,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/unreal_dark_chocolate_peanut_gems.jpg,Grocery,BOGO,,false
-Lala Yogurt Smoothie,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lala_yogurt_smoothie.jpg,Dairy,BOGO,,false
-Tampico Punch,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tampico_punch.jpg,Grocery,BOGO,,false
-MiraLax Laxative,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/miralax_laxative.jpg,Health & Nutrition,BOGO,Save $5.00 with digital coupon,false
-V8 Splash Beverage,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/v8_splash_beverage.jpg,Grocery,BOGO,,false
-Brownie Brittle Thin & Crispy Brownie Snack,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/brownie_brittle_thin_crispy_brownie_snack.jpg,Grocery,BOGO,,false
-Sun Tropics Coco Rolls,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sun_tropics_coco_rolls.jpg,Grocery,BOGO,,false
-Soules Kitchen Entrees,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/soules_kitchen_entrees.jpg,Meat,BOGO,,false
-Sabra Guacamole,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sabra_guacamole.jpg,Deli,BOGO,,false
-Michaels of Brooklyn Pasta Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/michaels_of_brooklyn_pasta_sauce.jpg,Grocery,BOGO,,false
-Lakanto Sweeteners,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lakanto_sweeteners.jpg,Grocery,BOGO,,false
-Foster Farms Take Out Crispy Wings,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/foster_farms_take_out_crispy_wings.jpg,Meat,BOGO,,false
-Bumble Bee Premium White Chicken Chunks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bumble_bee_premium_white_chicken_chunks.jpg,Grocery,BOGO,,false
-1st Phorm Level-1 Protein Bar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/1st_phorm_level1_protein_bar.jpg,Health & Nutrition,BOGO,,false
-Karma Probiotic Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/karma_probiotic_water.jpg,Grocery,BOGO,,false
-Just Ice Tea Tea,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/just_ice_tea_tea.jpg,Grocery,BOGO,,false
-Nature's Way Sambucus Lozenges,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/natures_way_sambucus_lozenges.jpg,Health & Nutrition,BOGO,,false
-Wellshire Lunch Meats,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/wellshire_lunch_meats.jpg,Meat,BOGO,,false
-Imagine Broth,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/imagine_broth.jpg,Grocery,BOGO,,false
-Bacon Up Bacon Grease,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bacon_up_bacon_grease.jpg,Grocery,BOGO,,false
-Rib Rack Pork Rinds,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/rib_rack_pork_rinds.jpg,Grocery,BOGO,,false
-Yumi Organic Toddler Bar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/yumi_organic_toddler_bar.jpg,Baby,BOGO,,false
-Nivea Men Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/nivea_men_products.jpg,Beauty & Personal Care,BOGO,,false
-Sylvania Light Bulbs,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sylvania_light_bulbs.jpg,Housewares,BOGO,,false
-Lovetta Cream,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lovetta_cream.jpg,Grocery,BOGO,,false
-Tuscanini Pizza,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tuscanini_pizza.jpg,Frozen Food,BOGO,,false
-Kosmos Q Rub,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/kosmos_q_rub.jpg,Grocery,BOGO,,false
-Javvy Protein Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/javvy_protein_coffee.jpg,Grocery,BOGO,,false
-Zhou Dietary Supplements,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/zhou_dietary_supplements.jpg,Health & Nutrition,BOGO,,false
-Schmidt's Natural Deodorant,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/schmidts_natural_deodorant.jpg,Beauty & Personal Care,BOGO,,false
-Oats Overnight Shake,/cms/images/publix/no-image.svg,Grocery,BOGO,,false
-Heali Cooling Therapeutic Tape,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/heali_cooling_therapeutic_tape.jpg,Health & Nutrition,BOGO,,false
-Ecotools or Real Techniques Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ecotools_or_real_techniques_products.jpg,Beauty & Personal Care,BOGO,,false
-Katz Gluten Free Rugelech,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/katz_gluten_free_rugelech.jpg,Frozen Food,BOGO,,false
-Top Speedz Seed Crackers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/top_speedz_seed_crackers.jpg,Deli,BOGO,,false
-Hennnings Cheddar Cheese,/cms/images/publix/no-image.svg,Deli,BOGO,,false
-Heali Therapeutic Tape,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/heali_therapeutic_tape.jpg,Health & Nutrition,BOGO,,false
-Gayo Azul Edam Wedge Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gayo_azul_edam_wedge_cheese.jpg,Deli,BOGO,,false
-Dreamfarm Kitchen Tools & Gadgets,/cms/images/publix/no-image.svg,Housewares,BOGO,,false
-Air Wick Scented Oil Refills,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/air_wick_scented_oil_refills.jpg,Housewares,BOGO,,false
-Banquet Meal,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/banquet_meal.jpg,Frozen Food,BOGO,,false
-Belgioioso Crumbly Gorgonzola,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/belgioioso_crumbly_gorgonzola.jpg,Deli,BOGO,,false
-BioFreeze Pain Relief,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/biofreeze_pain_relief.jpg,Health & Nutrition,BOGO,,false
-Black Creek Cheddar Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/black_creek_cheddar_cheese.jpg,Deli,BOGO,,false
-Campbell's Soup,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/campbells_soup.jpg,Grocery,BOGO,,false
-Carbona Laundry Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/carbona_laundry_products.jpg,Non-Foods,BOGO,,false
-Catalina Crunch Cereal,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/catalina_crunch_cereal.jpg,Grocery|Protein,BOGO,,false
-Catalina Crunch Protein Snack Mix,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/catalina_crunch_protein_snack_mix.jpg,Grocery|Protein,BOGO,,false
-Celestial Seasonings Tea Bags,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/celestial_seasonings_tea_bags.jpg,Grocery,BOGO,,false
-Chosen Foods 100% Pure Avocado Oil Spray,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/chosen_foods_100_pure_avocado_oil_spray.jpg,Grocery,BOGO,,false
-Clay Shannon Cabernet Sauvignon Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/clay_shannon_cabernet_sauvignon_wine.jpg,Beer & Wine,BOGO,,false
-CLR Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/clr_products.jpg,Non-Foods,BOGO,,false
-Cooked Perfect Meatballs,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cooked_perfect_meatballs.jpg,Frozen Food|Protein,BOGO,,false
-Crest 3DWhitestrips Dental Whitening Kit,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/crest_3dwhitestrips_dental_whitening_kit.jpg,Beauty & Personal Care,BOGO,Save $5.00 with digital coupon,false
-Eight O'Clock Ground or Whole Bean Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/eight_oclock_ground_or_whole_bean_coffee.jpg,Grocery,BOGO,,false
-Emmi Le Gruyere Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/emmi_le_gruyere_cheese.jpg,Deli,BOGO,,false
-Entenmann's Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/entenmanns_products.jpg,Grocery,BOGO,,false
-Fage Sour Cream,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fage_sour_cream.jpg,Dairy,BOGO,,false
-Flipz Chocolate Covered Pretzels,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/flipz_chocolate_covered_pretzels.jpg,Grocery,BOGO,,false
-Food for Life English Muffins,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/food_for_life_english_muffins.jpg,Frozen Food,BOGO,,false
-General Mills Cereal-All,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/general_mills_cerealall.jpg,Grocery,BOGO,,false
-Godshall's Bacon,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/godshalls_bacon.jpg,Meat,BOGO,,false
-Gold Medal Flour,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gold_medal_flour.jpg,Grocery,BOGO,,false
-Green Giant Vegetables,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/green_giant_vegetables.jpg,Grocery,BOGO,,false
-Hatfield Ham Steak,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hatfield_ham_steak.jpg,Meat|Protein,BOGO,,false
-Hefty Press to Close Bags,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hefty_press_to_close_bags.jpg,Non-Foods,BOGO,,false
-Hot Shot Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hot_shot_products.jpg,Non-Foods,BOGO,,false
-Innovasian Cuisine Side Dish,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/innovasian_cuisine_side_dish.jpg,Frozen Food,BOGO,,false
-Kellogg's Special K Protein Meal Bars,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/kelloggs_special_k_protein_meal_bars.jpg,Grocery,BOGO,,false
-Khloud Protein Popcorn,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/khloud_protein_popcorn.jpg,Grocery,BOGO,,false
-Kim Crawford Prosecco Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/kim_crawford_prosecco_wine.jpg,Beer & Wine,BOGO,,false
-"Kinder Minis or Kinder Bueno Bites, Crunch, Butterfinger, Baby Ruth, 100 Grand Minis",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/kinder_minis_or_kinder_bueno_bites_crunch_butterfinger_baby_ruth_100_grand_minis.jpg,Grocery,BOGO,,false
-Louisa Toasted Ravioli or Mac & Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/louisa_toasted_ravioli_or_mac_cheese.jpg,Frozen Food,BOGO,,false
-Luxus Vodka,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/luxus_vodka.jpg,Liquor,BOGO,,false
-Made by James Cabernet Sauvignon Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/made_by_james_cabernet_sauvignon_wine.jpg,Beer & Wine,BOGO,,false
-Mesmerize Rose Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mesmerize_rose_wine.jpg,Beer & Wine,BOGO,,false
-Mission Flour Tortillas,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mission_flour_tortillas.jpg,Grocery,BOGO,,false
-Mucinex Cold & Fever Medicine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mucinex_cold_fever_medicine.jpg,Health & Nutrition,BOGO,,false
-Nestle Drumstick Sundae Cones or Lil' or Mini Drums Cones or Oreo Frozen Dairy Dessert Cones,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/nestle_drumstick_sundae_cones_or_lil_or_mini_drums_cones_or_oreo_frozen_dairy_dessert_cones.jpg,Frozen Food,BOGO,,false
-Nutrish Soup Bones Chew Bones or Dog Treats,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/nutrish_soup_bones_chew_bones_or_dog_treats.jpg,Pet,BOGO,,false
-Welly Bandages,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/welly_bandages.jpg,Health & Nutrition,BOGO,,false
-Bakr Ready to Bake Cookie Dough,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bakr_ready_to_bake_cookie_dough.jpg,Frozen Food,BOGO,,false
-Kernel Season's Flavored Popcorn Seasoning,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/kernel_seasons_flavored_popcorn_seasoning.jpg,Grocery,BOGO,,false
-"Chameleon Organic Cold Brew Espresso Coffee, Concentrate",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/chameleon_organic_cold_brew_espresso_coffee_concentrate.jpg,Dairy,BOGO,,false
-Castleberry's Hot Dog Chili Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/castleberrys_hot_dog_chili_sauce.jpg,Grocery,BOGO,,false
-6-Pack Pepsi Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/6pack_pepsi_products.jpg,Grocery,BOGO,,false
-Perdue Shortcuts Diced Chicken,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/perdue_shortcuts_diced_chicken.jpg,Meat|Protein,BOGO,,false
-Peter Pan Peanut Butter or Maranatha Butter,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/peter_pan_peanut_butter_or_maranatha_butter.jpg,Grocery,BOGO,,false
-Planters Mixed Nuts,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/planters_mixed_nuts.jpg,Grocery,BOGO,,false
-Publix Omeprazole Acid Reducer,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_omeprazole_acid_reducer.jpg,Health & Nutrition,BOGO,,false
-Publix Holiday Wrapping Paper,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_holiday_wrapping_paper.jpg,Housewares,BOGO,,false
-Purina Moist & Meaty Dog Food,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/purina_moist_meaty_dog_food.jpg,Pet,BOGO,,false
-Rana Tortelloni,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/rana_tortelloni.jpg,Meat,BOGO,,false
-Ronzoni Pasta,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ronzoni_pasta.jpg,Grocery,BOGO,,false
-Sapjack Organic Maple Syrup,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sapjack_organic_maple_syrup.jpg,Grocery,BOGO,,false
-Schick Cartridges,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/schick_cartridges.jpg,Beauty & Personal Care,BOGO,,false
-Shaft's Serendipity Cheese,/cms/images/publix/no-image.svg,Deli,BOGO,,false
-Slim Jim Snack Sticks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/slim_jim_snack_sticks.jpg,Meat,BOGO,,false
+Classico Pasta Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/classico_pasta_sauce.jpg,Grocery,BOGO,,false
+King Arthur Flour,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/king_arthur_flour.jpg,Grocery,BOGO,,false
+Donut Shop K-Cup Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/donut_shop_kcup_coffee.jpg,Grocery,BOGO,,false
+Duncan Hines Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/duncan_hines_products.jpg,Grocery,BOGO,,false
+Morton & Bassett Spices,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/morton_bassett_spices.jpg,Grocery,BOGO,,false
+Barilla Pasta,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/barilla_pasta.jpg,Grocery,BOGO,,false
+Splenda Sweetener,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/splenda_sweetener.jpg,Grocery,BOGO,,false
+Nabisco Family Size Crackers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/nabisco_family_size_crackers.jpg,Grocery,BOGO,,false
+Olina's Bakehouse Specialty Crackers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/olinas_bakehouse_specialty_crackers.jpg,Grocery,BOGO,,false
+Sara Lee Honey Wheat Bread,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sara_lee_honey_wheat_bread.jpg,Grocery,BOGO,,false
 Snyder's of Hanover Pretzels,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/snyders_of_hanover_pretzels.jpg,Grocery,BOGO,,false
-"Stonewall Kitchen Jelly, Jam, or Marmalade",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/stonewall_kitchen_jelly_jam_or_marmalade.jpg,Grocery,BOGO,,false
-Sweet Nothings Acai Bowl,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sweet_nothings_acai_bowl.jpg,Frozen Food,BOGO,,false
-Swiss Miss Hot Cocoa Mix,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/swiss_miss_hot_cocoa_mix.jpg,Grocery,BOGO,,false
-Tyson Breaded Chicken,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tyson_breaded_chicken.jpg,Frozen Food|Protein,BOGO,,false
-Ventriloquist Cabernet Sauvignon Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ventriloquist_cabernet_sauvignon_wine.jpg,Beer & Wine,BOGO,,false
-6-Pack Victory Brewing Co. Beer,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/6pack_victory_brewing_co_beer.jpg,Beer & Wine,BOGO,,false
-Vidamigos Blanco Tequila,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/vidamigos_blanco_tequila.jpg,Liquor,BOGO,,false
-Vine to Bar Dark Chocolate Squares,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/vine_to_bar_dark_chocolate_squares.jpg,Grocery,BOGO,,false
-Walker's Shortbread Cookies,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/walkers_shortbread_cookies.jpg,Grocery,BOGO,,false
-Weber Ranch 1902 Vodka,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/weber_ranch_1902_vodka.jpg,Liquor,BOGO,,false
-Wish-Bone Dressing,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/wishbone_dressing.jpg,Grocery,BOGO,,false
-Zephyrhills or Pure Life Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/zephyrhills_or_pure_life_water.jpg,Grocery,BOGO,,false
-Pepperidge Farm Goldfish Baked Snack Crackers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pepperidge_farm_goldfish_baked_snack_crackers.jpg,Grocery,B2G1,,false
-Gatorade Thirst Quencher,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gatorade_thirst_quencher.jpg,Grocery,B2G1,,false
-Zephyrhills Spring Water or Pure Life Purified Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/zephyrhills_spring_water_or_pure_life_purified_water.jpg,Grocery,B2G1,,false
-6-Pack Coca-Cola Soft Drink Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/6pack_cocacola_soft_drink_products.jpg,Grocery,B2G2,,false
-La Croix Sparkling Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/la_croix_sparkling_water.jpg,Grocery,B2G2,,false
-Lindt Excellence Chocolate,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lindt_excellence_chocolate.jpg,Grocery,B2G1,,false
-Stacy's Pita Chips or Thins or Bagel Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/stacys_pita_chips_or_thins_or_bagel_chips.jpg,Deli,B2G1,,false
-8-Pack Coca-Cola Soft Drink Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/8pack_cocacola_soft_drink_products.jpg,Grocery,B2G1,,false
-Pepsi Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pepsi_products.jpg,Grocery,B2G2,,false
-10-Pack Pepsi Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/10pack_pepsi_products.jpg,Grocery,B2G1,Save $3.00 with digital coupon,false
-Gatorlyte Electrolyte Beverage,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gatorlyte_electrolyte_beverage.jpg,Grocery,B2G2,,false
-Poppi Prebiotic Soda,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/poppi_prebiotic_soda.jpg,Grocery,B2G2,,false
-Electrolit Electrolyte Beverage,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/electrolit_electrolyte_beverage.jpg,Grocery,B2G1,,false
-Vita Coco Coconut Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/vita_coco_coconut_water.jpg,Grocery,B2G1,,false
-Big Easy Pop Organic Soda,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/big_easy_pop_organic_soda.jpg,Produce,B2G1,,false
-12-Pack Zevia Zero Sugar Soda,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/12pack_zevia_zero_sugar_soda.jpg,Grocery,B2G1,,false
-Sanpellegrino Ciao! Sparkling Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sanpellegrino_ciao_sparkling_water.jpg,Grocery,B2G1,,false
-Celsius Energy Drink,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/celsius_energy_drink.jpg,Grocery,B2G1,,false
+Voortman Wafers or Cookies,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/voortman_wafers_or_cookies.jpg,Grocery,BOGO,,false
+Pepperidge Farm Cookies,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pepperidge_farm_cookies.jpg,Grocery,BOGO,,false
+Tostitos or Ruffles Snacks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tostitos_or_ruffles_snacks.jpg,Grocery,BOGO,,false
+"Chex Mix, Gardetto's, or Bugles Snacks",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/chex_mix_gardettos_or_bugles_snacks.jpg,Grocery,BOGO,,false
+Royal Oak Hardwood Lump Charcoal,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/royal_oak_hardwood_lump_charcoal.jpg,Non-Foods,BOGO,,false
+Publix Alkaline Long-Lasting Battery,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_alkaline_longlasting_battery.jpg,Non-Foods,BOGO,,false
+The Pink Stuff Cleaners,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/the_pink_stuff_cleaners.jpg,Non-Foods,BOGO,,false
+Finish Dishwasher Detergent,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/finish_dishwasher_detergent.jpg,Non-Foods,BOGO,,false
+Batiste Dry Shampoo,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/batiste_dry_shampoo.jpg,Beauty & Personal Care,BOGO,,false
+Arm & Hammer or Xtra Laundry Detergent,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/arm_hammer_or_xtra_laundry_detergent.jpg,Non-Foods,BOGO,,false
+Publix Medium Shrimp Platter,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_medium_shrimp_platter.jpg,Seafood,BOGO,,false
+Cella's Chocolate Covered Cherries,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cellas_chocolate_covered_cherries.jpg,Grocery,BOGO,,false
+Sanders Chocolate Sea Salt Caramels,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sanders_chocolate_sea_salt_caramels.jpg,Grocery,BOGO,,false
+M&M's Chocolate Candies,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mms_chocolate_candies.jpg,Grocery,BOGO,,false
+Red Apple Gouda Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/red_apple_gouda_cheese.jpg,Deli,BOGO,,false
+Cheez-It Baked Snack Crackers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cheezit_baked_snack_crackers.jpg,Grocery,BOGO,,false
+Tony's Chocolonely Chocolate Bar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tonys_chocolonely_chocolate_bar.jpg,Grocery,BOGO,,false
+Barnana Organic Plantain Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/barnana_organic_plantain_chips.jpg,Grocery,BOGO,,false
+Celentano Pasta,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/celentano_pasta.jpg,Frozen Food,BOGO,,false
+Werther's Original Caramel Candies,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/werthers_original_caramel_candies.jpg,Grocery,BOGO,,false
+Westbrae Beans,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/westbrae_beans.jpg,Grocery,BOGO,,false
+Armour Meatballs,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/armour_meatballs.jpg,Frozen Food|Protein,BOGO,,false
+Rubbermaid Food Storage Containers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/rubbermaid_food_storage_containers.jpg,Housewares,BOGO,,false
+221 B.C. Organic Kombucha,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/221_bc_organic_kombucha.jpg,Produce,BOGO,,false
+General Mills Chex Cereal,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/general_mills_chex_cereal.jpg,Grocery,BOGO,,false
+Russell Stover Chocolates,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/russell_stover_chocolates.jpg,Grocery,BOGO,,false
+Pacific Foods Organic Broth,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pacific_foods_organic_broth.jpg,Grocery,BOGO,,false
+Mary's Gone Crackers Organic Crackers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/marys_gone_crackers_organic_crackers.jpg,Grocery,BOGO,,false
+"Vanity Fair Napkins: Everyday Casual or Extra Absorbent, or Entertain",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/vanity_fair_napkins_everyday_casual_or_extra_absorbent_or_entertain.jpg,Non-Foods,BOGO,,false
+6-Pack Coca-Cola Soft Drink Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/6pack_cocacola_soft_drink_products.jpg,Grocery,BOGO,,false
+Pastazara Organic Pasta,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pastazara_organic_pasta.jpg,Grocery,BOGO,,false
+GreenWise Boneless Skinless Chicken Breast,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/greenwise_boneless_skinless_chicken_breast.jpg,Meat|Protein,BOGO,,false
+Publix Shrimp Entrees,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_shrimp_entrees.jpg,Frozen Food,BOGO,,false
+Hormel Natural Choice Lunch Meats,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hormel_natural_choice_lunch_meats.jpg,Meat,BOGO,,false
+Jennie-O Ground Turkey,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/jennieo_ground_turkey.jpg,Meat|Protein,BOGO,,false
+Eckrich Polska Kielbasa,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/eckrich_polska_kielbasa.jpg,Meat,BOGO,,false
+Sugarbee Apples,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/sugarbee_apples.jpg,Produce,BOGO,,false
+Taylor Farms Chopped Salad Kit,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/taylor_farms_chopped_salad_kit.jpg,Produce,BOGO,,false
+Classic Dozen Roses,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/classic_dozen_roses.jpg,Floral,BOGO,,false
+Baby Seedless Cucumbers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/baby_seedless_cucumbers.jpg,Produce,BOGO,,false
+Happy Egg Co. Organic Brown Eggs,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/happy_egg_co_organic_brown_eggs.jpg,Dairy,BOGO,,false
+Frito Lay Simply Snacks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/frito_lay_simply_snacks.jpg,Grocery,BOGO,,false
+Siete Taco Seasoning,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/siete_taco_seasoning.jpg,Grocery,BOGO,,false
+Nutty & Fruity Mango,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/nutty_fruity_mango.jpg,Produce,BOGO,,false
+Cool Whip Whipped Topping,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cool_whip_whipped_topping.jpg,Frozen Food,BOGO,,false
+Campbell's Spaghettios Pasta,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/campbells_spaghettios_pasta.jpg,Grocery,BOGO,,false
+Toufayan Pita Bread,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/toufayan_pita_bread.jpg,Deli,BOGO,,false
+Land O Lakes Butter Spread,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/land_o_lakes_butter_spread.jpg,Dairy,BOGO,,false
+Nature's Own Perfectly Crafted Bread,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/natures_own_perfectly_crafted_bread.jpg,Grocery,BOGO,,false
+Pur Gum,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pur_gum.jpg,Grocery,BOGO,,false
+Lemon Perfect Hydrating Lemon Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lemon_perfect_hydrating_lemon_water.jpg,Grocery,BOGO,,false
+Cacique Ranchero Queso Fresco Chunk Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cacique_ranchero_queso_fresco_chunk_cheese.jpg,Dairy,BOGO,,false
+Bibigo Seaweed Snack,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bibigo_seaweed_snack.jpg,Grocery,BOGO,,false
+Ball Park Franks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ball_park_franks.jpg,Meat,BOGO,,false
+Publix Salsa,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_salsa.jpg,Deli,BOGO,,false
+Stahl-Meyer Hot Dogs,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/stahlmeyer_hot_dogs.jpg,Meat,BOGO,,false
+Entenmann's Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/entenmanns_products.jpg,Grocery,BOGO,,false
+Rachael Ray Nutrish Dog Food,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/rachael_ray_nutrish_dog_food.jpg,Pet,BOGO,,false
+Naked Smoothie,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/naked_smoothie.jpg,Produce,BOGO,,false
+Senor Rico Rice Pudding,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/senor_rico_rice_pudding.jpg,Dairy,BOGO,,false
+Setton Farms Organic Shelled Pistachios,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/setton_farms_organic_shelled_pistachios.jpg,Produce,BOGO,,false
+Senor Rico Desserts,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/senor_rico_desserts.jpg,Dairy,BOGO,,false
+Publix Chocolate Chip Cannoli Dip,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_chocolate_chip_cannoli_dip.jpg,Deli,BOGO,,false
+Setton Farms Organic In-Shell Pistachios,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/setton_farms_organic_inshell_pistachios.jpg,Produce,BOGO,,false
+Churu Cat Treats,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/churu_cat_treats.jpg,Pet,BOGO,,false
+Zulka Pure Cane Sugar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/zulka_pure_cane_sugar.jpg,Grocery,BOGO,,false
+Meow Mix Cat Food,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/meow_mix_cat_food.jpg,Pet,BOGO,,false
+Yucatan Guacamole,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/yucatan_guacamole.jpg,Produce,BOGO,,false
+Hostess Cupcakes,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hostess_cupcakes.jpg,Grocery,BOGO,,false
+Irish Spring Deodorant Soap Bars,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/irish_spring_deodorant_soap_bars.jpg,Beauty & Personal Care,BOGO,,false
+Bibigo Seaweed Wraps,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bibigo_seaweed_wraps.jpg,Grocery,BOGO,,false
+Spring Tree Syrup,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/spring_tree_syrup.jpg,Grocery,BOGO,,false
+Handi-foil Pans,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/handifoil_pans.jpg,Housewares,BOGO,,false
+The Ginger People Gin Gins Ginger Candy,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/the_ginger_people_gin_gins_ginger_candy.jpg,Grocery,BOGO,,false
+Darrell Lea Licorice,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/darrell_lea_licorice.jpg,Grocery,BOGO,,false
+Fishwife Tinned Seafood Co. Albacore Tuna,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fishwife_tinned_seafood_co_albacore_tuna.jpg,Grocery|Seafood,BOGO,,false
+Siete Corn Taco Shells,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/siete_corn_taco_shells.jpg,Grocery,BOGO,,false
+Late July Snacks Tortilla Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/late_july_snacks_tortilla_chips.jpg,Grocery,BOGO,,false
+Mama Mancini's Chicken Panini,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mama_mancinis_chicken_panini.jpg,Deli,BOGO,,false
+Bibigo Rice,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bibigo_rice.jpg,Grocery,BOGO,,false
+Fiorucci Panino Fingers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fiorucci_panino_fingers.jpg,Deli,BOGO,,false
+Once Upon A Farm Baby Food,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/once_upon_a_farm_baby_food.jpg,Dairy,BOGO,,false
+La Bonne Vie Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/la_bonne_vie_cheese.jpg,Deli,BOGO,,false
+Fruit Riot Frozen Fruit,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fruit_riot_frozen_fruit.jpg,Frozen Food,BOGO,,false
+Good 'n' Fun Dog Treats,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/good_n_fun_dog_treats.jpg,Pet,BOGO,,false
+Nivea Men Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/nivea_men_products.jpg,Beauty & Personal Care,BOGO,,false
+Siete Refried Beans,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/siete_refried_beans.jpg,Grocery,BOGO,,false
+Gorgie Energy Drink,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gorgie_energy_drink.jpg,Grocery,BOGO,,false
+Drop Artesian Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/drop_artesian_water.jpg,Grocery,BOGO,,false
+Smithfield Smokehouse Reserve Smoked Bacon,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/smithfield_smokehouse_reserve_smoked_bacon.jpg,Meat,BOGO,,false
+Arm & Hammer Cat Litter,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/arm_hammer_cat_litter.jpg,Pet,BOGO,,false
+Mucinex Instasoothe Medicated Drops,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mucinex_instasoothe_medicated_drops.jpg,Health & Nutrition,BOGO,,false
+Artisan Kitchens Egg Bites,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/artisan_kitchens_egg_bites.jpg,Deli,BOGO,,false
+Capri Sun Juice,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/capri_sun_juice.jpg,Grocery,BOGO,,false
+4505 Chicharrones,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/4505_chicharrones.jpg,Grocery,BOGO,,false
+Mae Ploy Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mae_ploy_sauce.jpg,Grocery,BOGO,,false
+Blue Buffalo Nudges Dog Treats,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/blue_buffalo_nudges_dog_treats.jpg,Pet,BOGO,,false
+Traditional Medicinals Organic Herbal Tea Bags,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/traditional_medicinals_organic_herbal_tea_bags.jpg,Grocery,BOGO,,false
+Bibigo Korean BBQ Marinade & Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bibigo_korean_bbq_marinade_sauce.jpg,Grocery,BOGO,,false
+Seattle's Best Coffee Ground Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/seattles_best_coffee_ground_coffee.jpg,Grocery,BOGO,,false
+1st Phorm Level-1 Protein Bar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/1st_phorm_level1_protein_bar.jpg,Health & Nutrition,BOGO,,false
+Real Infused Exotics Cream of Coconut,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/real_infused_exotics_cream_of_coconut.jpg,Grocery,BOGO,,false
+Popwell Prebiotic Flavored Soda,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/popwell_prebiotic_flavored_soda.jpg,Grocery,BOGO,,false
+Flora Grissini Italian Bread Sticks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/flora_grissini_italian_bread_sticks.jpg,Grocery,BOGO,,false
+Good Good Jam,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/good_good_jam.jpg,Grocery,BOGO,,false
+Zum Goat's Milk Bar Soap,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/zum_goats_milk_bar_soap.jpg,Beauty & Personal Care,BOGO,,false
+Siete Botana Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/siete_botana_sauce.jpg,Grocery,BOGO,,false
+Stella & Chewy's Freeze-Dried Raw Meal,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/stella_chewys_freezedried_raw_meal.jpg,Pet,BOGO,,false
+Orchard Valley Harvest Peanuts,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/orchard_valley_harvest_peanuts.jpg,Produce,BOGO,,false
+Mineragua Sparkling Mineral Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/mineragua_sparkling_mineral_water.jpg,Grocery,BOGO,,false
+Zum Hand Soap,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/zum_hand_soap.jpg,Beauty & Personal Care,BOGO,,false
+Bibigo Gochujang Hot & Sweet Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bibigo_gochujang_hot_sweet_sauce.jpg,Grocery,BOGO,,false
+Quaker Instant Oatmeal or Instant Grits,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/quaker_instant_oatmeal_or_instant_grits.jpg,Grocery,BOGO,,false
+Bibigo Organic Seaweed Snack,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bibigo_organic_seaweed_snack.jpg,Grocery,BOGO,,false
+Village Candle,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/village_candle.jpg,Housewares,BOGO,,false
+Vagisil Feminine Wash,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/vagisil_feminine_wash.jpg,Beauty & Personal Care,BOGO,,false
+Oceanblue Professional Dietary Supplement,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/oceanblue_professional_dietary_supplement.jpg,Health & Nutrition,BOGO,,false
+Gentlemen's Collection by Village Candle,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gentlemens_collection_by_village_candle.jpg,Housewares,BOGO,,false
+Manischewitz Potato Knishes,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/manischewitz_potato_knishes.jpg,Frozen Food,BOGO,,false
+Marin Petite Brie Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/marin_petite_brie_cheese.jpg,Deli,BOGO,,false
+Traditional Medicinals Organic Throat Drops,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/traditional_medicinals_organic_throat_drops.jpg,Health & Nutrition,BOGO,,false
+Marie's Veggie Sauces,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/maries_veggie_sauces.jpg,Produce,BOGO,,false
+The Ginger People Dietary Supplement,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/the_ginger_people_dietary_supplement.jpg,Health & Nutrition,BOGO,,false
+Tour Eiffel Glazed Pork Pate,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tour_eiffel_glazed_pork_pate.jpg,Deli,BOGO,,false
+Pirq Plant Protein Shake,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pirq_plant_protein_shake.jpg,Health & Nutrition,BOGO,,false
+Siete Seasoning,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/siete_seasoning.jpg,Grocery,BOGO,,false
+Savannah Bee Honey,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/savannah_bee_honey.jpg,Deli,BOGO,,false
+6-Pack 7UP Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/6pack_7up_products.jpg,Grocery,BOGO,,false
+Affresh Dishwasher or Washing Machine Cleaner,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/affresh_dishwasher_or_washing_machine_cleaner.jpg,Non-Foods,BOGO,,false
+Alessi Calabrian Chili Crisp,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/alessi_calabrian_chili_crisp.jpg,Grocery,BOGO,,false
+Art of the Cooper Pinot Noir Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/art_of_the_cooper_pinot_noir_wine.jpg,Beer & Wine,BOGO,,false
+Ash & Reed Cabernet Sauvignon Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ash_reed_cabernet_sauvignon_wine.jpg,Beer & Wine,BOGO,,false
+Athenos Feta Cheese: Crumbled or Chunk,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/athenos_feta_cheese_crumbled_or_chunk.jpg,Dairy,BOGO,,false
+Bear & Burton's Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bear_burtons_sauce.jpg,Grocery,BOGO,,false
+Belgioioso Marinated Fresh Mozzarella Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/belgioioso_marinated_fresh_mozzarella_cheese.jpg,Deli,BOGO,,false
+Ben & Jerry's Ice Cream Bars,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ben_jerrys_ice_cream_bars.jpg,Frozen Food,BOGO,,false
+Betty Crocker Fruit Snacks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/betty_crocker_fruit_snacks.jpg,Grocery,BOGO,,false
+Biofreeze Pain Relief,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/biofreeze_pain_relief.jpg,Health & Nutrition,BOGO,,false
+Borden Grated Parmesan or Parmesan & Romano Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/borden_grated_parmesan_or_parmesan_romano_cheese.jpg,Grocery,BOGO,,false
+Bubly Sparkling Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/bubly_sparkling_water.jpg,Grocery,BOGO,,false
+Califia Farms Cold Brew or Iced Coffee,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/califia_farms_cold_brew_or_iced_coffee.jpg,Dairy,BOGO,,false
+Colgate Optic White Toothpaste,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/colgate_optic_white_toothpaste.jpg,Beauty & Personal Care,BOGO,,false
+Crunch Chocolate Candy Bar,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/crunch_chocolate_candy_bar.jpg,Grocery,BOGO,,false
+"Dash Salt-Free Seasoning Blend, or Weber Seasoning",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/dash_saltfree_seasoning_blend_or_weber_seasoning.jpg,Grocery,BOGO,,false
+"Dave's Killer Bread Organic Bagels, Breakfast Bread, or English Muffins",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/daves_killer_bread_organic_bagels_breakfast_bread_or_english_muffins.jpg,Grocery,BOGO,,false
+Dave's Killer Bread Organic Bars or Snack Bites,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/daves_killer_bread_organic_bars_or_snack_bites.jpg,Grocery,BOGO,,false
+Dixie Plates or Bowls,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/dixie_plates_or_bowls.jpg,Non-Foods,BOGO,,false
+Edy's Ice Cream; or Edy's or Oreo Frozen Dairy Dessert,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/edys_ice_cream_or_edys_or_oreo_frozen_dairy_dessert.jpg,Frozen Food,BOGO,,false
+Eggland's Best Omelets,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/egglands_best_omelets.jpg,Frozen Food|Protein,BOGO,,false
+Eternal Spring Water,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/eternal_spring_water.jpg,Grocery,BOGO,,false
+Evol. Entrees,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/evol_entrees.jpg,Frozen Food,BOGO,,false
+6-Pack Famosa Lager Beer,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/6pack_famosa_lager_beer.jpg,Beer & Wine,BOGO,,false
+Farmrich French Toast Sticks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/farmrich_french_toast_sticks.jpg,Frozen Food,BOGO,,false
+Farmrich Snacks or Bagel Bites Pizza Snacks or Bagel Dogs,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/farmrich_snacks_or_bagel_bites_pizza_snacks_or_bagel_dogs.jpg,Frozen Food,BOGO,,false
+Fiorucci Gouda & Salami Panino Fingers,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/fiorucci_gouda_salami_panino_fingers.jpg,Deli|Protein,BOGO,,false
+6-Pack Founders Beer,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/6pack_founders_beer.jpg,Beer & Wine,BOGO,,false
+Gain Laundry Detergent,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gain_laundry_detergent.jpg,Non-Foods,BOGO,,false
+Gia Russa Pasta Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gia_russa_pasta_sauce.jpg,Grocery,BOGO,,false
+Glaceau Vitaminwater,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/glaceau_vitaminwater.jpg,Grocery,BOGO,,false
+Hellmann's Mayonnaise,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hellmanns_mayonnaise.jpg,Grocery,BOGO,,false
+Hidden Crest Vodka,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hidden_crest_vodka.jpg,Liquor,BOGO,,false
+Hormel Chili,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hormel_chili.jpg,Grocery|Protein,BOGO,,false
+Hormel Marinated Pork Tenderloin,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hormel_marinated_pork_tenderloin.jpg,Meat|Protein,BOGO,,false
+Hungry-Man Entrees,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hungryman_entrees.jpg,Frozen Food,BOGO,,false
+Hunt's Tomato Sauce,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/hunts_tomato_sauce.jpg,Grocery,BOGO,,false
+4-Pack I.B.C. Soda,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/4pack_ibc_soda.jpg,Grocery,BOGO,,false
+Icelandic Provision Skyr Yogurt,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/icelandic_provision_skyr_yogurt.jpg,Dairy|Protein,BOGO,,false
+Ile de France Paris Toasts,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ile_de_france_paris_toasts.jpg,Deli,BOGO,,false
+Jacks Peak Cabernet Sauvignon Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/jacks_peak_cabernet_sauvignon_wine.jpg,Beer & Wine,BOGO,,false
+Jell-O Family Size Instant Pudding,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/jello_family_size_instant_pudding.jpg,Grocery,BOGO,,false
+Kraft Macaroni & Cheese,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/kraft_macaroni_cheese.jpg,Grocery,BOGO,,false
+Land O Lakes Cheese Sticks,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/land_o_lakes_cheese_sticks.jpg,Dairy|Protein,BOGO,,false
+Lysol Cleaners,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lysol_cleaners.jpg,Non-Foods,BOGO,,false
+Lysol Multi-Surface Cleaner,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lysol_multisurface_cleaner.jpg,Non-Foods,BOGO,,false
+Maison de Madeleine Brut Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/maison_de_madeleine_brut_wine.jpg,Beer & Wine,BOGO,,false
+Marie Callender's Hand Pies,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/marie_callenders_hand_pies.jpg,Frozen Food,BOGO,Save $2.25 with digital coupon,false
+Tortilleria Mi Nina Organic Tortilla Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/tortilleria_mi_nina_organic_tortilla_chips.jpg,Deli,BOGO,,false
+Nature Valley Bars or Breakfast Biscuits,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/nature_valley_bars_or_breakfast_biscuits.jpg,Grocery,BOGO,,false
+Olive Garden Croutons,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/olive_garden_croutons.jpg,Grocery,BOGO,,false
+Orville Redenbacher's Gourmet Popping Corn,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/orville_redenbachers_gourmet_popping_corn.jpg,Grocery,BOGO,,false
+Oscar Mayer Bacon,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/oscar_mayer_bacon.jpg,Meat,BOGO,,false
+Gary's Quick Steak Sirloin Beef Steak,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/garys_quick_steak_sirloin_beef_steak.jpg,Frozen Food|Protein,BOGO,,false
+Welly Bandages,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/welly_bandages.jpg,Health & Nutrition,BOGO,,false
+Imagery Cabernet Sauvignon Wine,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/imagery_cabernet_sauvignon_wine.jpg,Beer & Wine,BOGO,,false
+Minden Mill Nevada Straight Rye Whiskey,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/minden_mill_nevada_straight_rye_whiskey.jpg,Liquor,BOGO,,false
+Graza Olive Oil,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/graza_olive_oil.jpg,Grocery,BOGO,,false
+Filthy Margarita Mix,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/filthy_margarita_mix.jpg,Liquor,BOGO,,false
+Uno Stromboli,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/uno_stromboli.jpg,Frozen Food|Protein,BOGO,,false
+"Wickles Pickles, Relish, Okra, Banana Pepper Rings, or Jalapeno Slices",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/wickles_pickles_relish_okra_banana_pepper_rings_or_jalapeno_slices.jpg,Grocery,BOGO,,false
+Organic Bosc Pears,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/organic_bosc_pears.jpg,Produce,BOGO,,false
+Pillsbury Ready To Bake! Cookie Dough,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pillsbury_ready_to_bake_cookie_dough.jpg,Dairy,BOGO,Save $1.00 with digital coupon,false
+Pioneer Gravy Mix,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pioneer_gravy_mix.jpg,Grocery,BOGO,,false
+Planters Nuts,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/planters_nuts.jpg,Grocery,BOGO,,false
+Pop-Tarts Toaster Pastries,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/poptarts_toaster_pastries.jpg,Grocery,BOGO,,false
+Post Cereal-All,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/post_cerealall.jpg,Grocery,BOGO,,false
+Power Up Premium Trail Mix,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/power_up_premium_trail_mix.jpg,Grocery,BOGO,,false
+Pringles Potato Crisps,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pringles_potato_crisps.jpg,Grocery,BOGO,,false
+"Progresso Bread Crumbs, or Panko Bread Crumbs",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/progresso_bread_crumbs_or_panko_bread_crumbs.jpg,Grocery,BOGO,,false
+Publix Young Turkey Breast,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_young_turkey_breast.jpg,Meat|Protein,BOGO,,false
+Publix Mild Guacamole,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_mild_guacamole.jpg,Deli,BOGO,,false
+Publix Ibuprofen Pain Reliever Fever Reducer,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/publix_ibuprofen_pain_reliever_fever_reducer.jpg,Health & Nutrition,BOGO,,false
+GreenWise Chicken Drumsticks or Bone-In Thighs,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/greenwise_chicken_drumsticks_or_bonein_thighs.jpg,Meat,BOGO,,false
+Quilted Northern Bathroom Tissue,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/quilted_northern_bathroom_tissue.jpg,Non-Foods,BOGO,,false
+8-Pack Rally Dog Vodka Ade,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/8pack_rally_dog_vodka_ade.jpg,Liquor,BOGO,,false
+Reser's Main St Bistro Sides or Hash Browns or Diced Potatoes,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/resers_main_st_bistro_sides_or_hash_browns_or_diced_potatoes.jpg,Meat,BOGO,,false
+Reynolds Wrap Aluminum Foil,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/reynolds_wrap_aluminum_foil.jpg,Non-Foods,BOGO,,false
+Rice-A-Roni Rice,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ricearoni_rice.jpg,Grocery,BOGO,,false
+Skinny Butcher Crazy Crispy Chicken,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/skinny_butcher_crazy_crispy_chicken.jpg,Frozen Food|Protein,BOGO,,false
+Stonyfield Kids Organic Yogurt,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/stonyfield_kids_organic_yogurt.jpg,Dairy,BOGO,,false
+Suja Organic Digestion Wellness Shot,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/suja_organic_digestion_wellness_shot.jpg,Produce,BOGO,,false
+The Greek Gods Greek Style Yogurt,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/the_greek_gods_greek_style_yogurt.jpg,Dairy,BOGO,,false
+Thomas' Bagels,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/thomas_bagels.jpg,Grocery,BOGO,,false
+Wonder Bread,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/wonder_bread.jpg,Grocery,BOGO,,false
+"Yoplait Original Yogurt, Fridge Pack",https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/yoplait_original_yogurt_fridge_pack.jpg,Dairy,BOGO,,false
 12-Pack Coca-Cola Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/12pack_cocacola_products.jpg,Grocery,B2G1,,false
-12-Pack Pepsi Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/12pack_pepsi_products.jpg,Grocery,B2G1,,false
-Snack Factory Pretzel Crisps,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/snack_factory_pretzel_crisps.jpg,Deli,B2G1,,false
-Starbucks Frappuccino Chilled Coffee Drink or Doubleshot,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/starbucks_frappuccino_chilled_coffee_drink_or_doubleshot.jpg,Grocery,B2G1,,false
+10-Pack Coca-Cola Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/10pack_cocacola_products.jpg,Grocery,B2G2,,false
+12-Pack 7UP Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/12pack_7up_products.jpg,Grocery,B2G1,,false
+Poppi Prebiotic Soda,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/poppi_prebiotic_soda.jpg,Grocery,B2G2,,false
+Pepsi Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pepsi_products.jpg,Grocery,B2G2,,false
+Ghirardelli Intense Dark Chocolate,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/ghirardelli_intense_dark_chocolate.jpg,Grocery,B2G1,Save $5.00 with digital coupon,false
+Pure Leaf Tea,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/pure_leaf_tea.jpg,Grocery,B2G1,,false
+Lindt Lindor Chocolate Truffles,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/lindt_lindor_chocolate_truffles.jpg,Grocery,B2G1,,false
+Stacy's Pita Chips or Thins or Bagel Chips,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/stacys_pita_chips_or_thins_or_bagel_chips.jpg,Deli,B2G1,,false
+Whisps Cheese Crisps,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/whisps_cheese_crisps.jpg,Deli,B2G1,,false
+Coca-Cola Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/cocacola_products.jpg,Grocery,B2G2,,false
+8-Pack Coca-Cola Soft Drink Products,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/8pack_cocacola_soft_drink_products.jpg,Grocery,B2G1,,false
+Gatorade Thirst Quencher,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/gatorade_thirst_quencher.jpg,Grocery,B2G1,,false
+Softsoap Liquid Hand Soap,https://raw.githubusercontent.com/Galigos162/publix-bogo-data/main/images/softsoap_liquid_hand_soap.jpg,Beauty & Personal Care,B2G1,,false
