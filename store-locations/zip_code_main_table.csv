@@ -52088,6 +52088,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33174,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
 33175,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
 33175,1748,West Bird Center,11495 Bird Rd,Miami,FL,West Bird Center
+33175,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33175,327,Tamiami Trail Shops,13850 SW 8th St,Miami,FL,Tamiami Trail
 33175,588,Publix at The Meadows,4260 SW 152nd Ave,Miami,FL,The Meadows
 33175,375,University Park Center North,1525 SW 107th Ave,Miami,FL,University Park
@@ -86429,13 +86430,12 @@ zipcode,storenumber,name,address,city,state,shortname
 45062,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45062,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45062,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45062,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45062,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45062,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45064,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45064,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45064,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45064,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-45064,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45065,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45065,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45065,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86476,7 +86476,6 @@ zipcode,storenumber,name,address,city,state,shortname
 45101,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45101,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45101,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45101,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45102,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45102,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45102,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -86512,8 +86511,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45106,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45107,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45107,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45107,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45107,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45107,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45107,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45107,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45111,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -86580,8 +86579,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45121,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45122,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45122,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45122,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45122,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45122,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45122,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45122,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45122,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -86631,8 +86630,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45140,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45140,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45140,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45140,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45140,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45140,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45142,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45142,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45142,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -86665,12 +86664,12 @@ zipcode,storenumber,name,address,city,state,shortname
 45147,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45147,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45147,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45147,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45147,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45147,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45148,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45148,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45148,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45148,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45148,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45148,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45148,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45150,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -86703,7 +86702,6 @@ zipcode,storenumber,name,address,city,state,shortname
 45154,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45154,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45154,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45154,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45155,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45155,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45155,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -86730,13 +86728,13 @@ zipcode,storenumber,name,address,city,state,shortname
 45157,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45158,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45158,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45158,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45158,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45158,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45158,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45158,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45158,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45158,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45158,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45158,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45159,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45159,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45159,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86779,6 +86777,7 @@ zipcode,storenumber,name,address,city,state,shortname
 45168,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45168,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45168,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45168,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45169,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45169,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45169,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86802,8 +86801,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45174,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45174,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45174,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45174,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45174,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45174,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45176,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45176,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45176,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -86823,44 +86822,44 @@ zipcode,storenumber,name,address,city,state,shortname
 45202,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45202,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45202,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45202,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45202,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45202,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45202,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45203,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45203,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45203,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45203,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45203,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45203,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45203,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45203,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45203,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45203,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45203,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45204,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45204,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45204,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45204,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45204,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45204,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45204,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45204,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45204,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45204,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45204,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+45204,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45205,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45205,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45205,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45205,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45205,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45205,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45205,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45205,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45205,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45205,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45205,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45206,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45206,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45206,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45206,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45206,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45206,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45206,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45206,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45206,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45206,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45207,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45207,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -86868,9 +86867,9 @@ zipcode,storenumber,name,address,city,state,shortname
 45207,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45207,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45207,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45207,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45207,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45207,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45207,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45208,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45208,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45208,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86878,8 +86877,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45208,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45208,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45208,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45208,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45208,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45208,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45209,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45209,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45209,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86887,16 +86886,16 @@ zipcode,storenumber,name,address,city,state,shortname
 45209,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45209,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45209,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45209,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45209,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-45211,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+45209,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45211,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45211,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45211,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45211,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45211,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45211,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45211,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45211,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45211,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45211,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45212,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45212,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -86904,36 +86903,36 @@ zipcode,storenumber,name,address,city,state,shortname
 45212,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45212,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45212,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45212,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45212,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45212,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45212,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45213,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45213,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45213,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45213,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45213,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45213,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45213,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45213,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45213,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45213,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45214,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45214,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45214,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45214,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45214,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45214,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45214,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45214,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45214,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45214,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45214,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+45214,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45215,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45215,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45215,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45215,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45215,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45215,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45215,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45215,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45215,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45215,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45216,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45216,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45216,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -86949,9 +86948,9 @@ zipcode,storenumber,name,address,city,state,shortname
 45217,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45217,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45217,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45217,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45217,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45217,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45217,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45218,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45218,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45218,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -86971,14 +86970,14 @@ zipcode,storenumber,name,address,city,state,shortname
 45219,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45219,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45220,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45220,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45220,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45220,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45220,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45220,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45220,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45220,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45220,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45220,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45220,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45223,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45223,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45223,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -86994,18 +86993,18 @@ zipcode,storenumber,name,address,city,state,shortname
 45224,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45224,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45224,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45224,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45224,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45224,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45224,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45224,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45225,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45225,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45225,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45225,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45225,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45225,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45225,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45225,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45225,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45225,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45225,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45226,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45226,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45226,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87013,8 +87012,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45226,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45226,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45226,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45226,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45226,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45226,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45227,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45227,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45227,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87030,36 +87029,36 @@ zipcode,storenumber,name,address,city,state,shortname
 45229,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45229,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45229,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45229,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45229,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45229,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45229,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+45229,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45230,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45230,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45230,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45230,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45230,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45230,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45230,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45230,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45230,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45230,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45230,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45231,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45231,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45231,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45231,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45231,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45231,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45231,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45231,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45231,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45231,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45232,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45232,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45232,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45232,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45232,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45232,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45232,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45232,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45232,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45232,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45232,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45233,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45233,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45233,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87075,35 +87074,35 @@ zipcode,storenumber,name,address,city,state,shortname
 45236,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45236,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45236,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45236,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45236,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45236,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45236,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45237,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45237,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45237,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45237,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45237,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45237,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45237,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45237,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45237,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45237,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+45237,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45238,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45238,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45238,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45238,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45238,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45238,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45238,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45238,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45238,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45238,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45239,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45239,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45239,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45239,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45239,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45239,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45239,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45239,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45239,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45239,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45240,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45240,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87120,18 +87119,18 @@ zipcode,storenumber,name,address,city,state,shortname
 45241,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45241,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45241,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-45241,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45241,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45241,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45241,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45242,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45242,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45242,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45242,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45242,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45242,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45242,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45242,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45242,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45242,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45243,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45243,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45243,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87139,8 +87138,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45243,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45243,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45243,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45243,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45243,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45243,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45244,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45244,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45244,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87148,8 +87147,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45244,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45244,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45244,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45244,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45244,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45244,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45245,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45245,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45245,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -87157,30 +87156,30 @@ zipcode,storenumber,name,address,city,state,shortname
 45245,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45245,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45245,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-45245,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45245,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45245,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45246,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45246,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45246,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45246,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45246,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45246,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45246,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45246,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45246,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45246,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45246,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45247,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45247,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45247,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45247,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+45247,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45247,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45247,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45247,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45247,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45247,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45248,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45248,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45248,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45248,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45248,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45248,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45248,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 45248,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -87192,17 +87191,17 @@ zipcode,storenumber,name,address,city,state,shortname
 45249,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45249,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45249,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+45249,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45249,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45249,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45249,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 45251,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45251,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45251,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45251,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45251,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45251,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-45251,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45251,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+45251,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 45251,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45252,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45252,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -87262,15 +87261,15 @@ zipcode,storenumber,name,address,city,state,shortname
 45309,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45310,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45310,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-45310,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45310,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+45310,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45311,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45311,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45311,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45311,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45312,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45312,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45312,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45312,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45312,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45314,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45314,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87285,8 +87284,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45316,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45316,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45317,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45317,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45317,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45317,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45317,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45318,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45318,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87321,8 +87320,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45325,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45325,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45326,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45326,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45326,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45326,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45326,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45327,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45327,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87342,8 +87341,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45331,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45332,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45332,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-45332,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45332,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+45332,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45333,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45333,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45333,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87371,8 +87370,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45341,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45341,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45342,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45342,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45342,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45342,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45342,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45344,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45344,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87386,10 +87385,10 @@ zipcode,storenumber,name,address,city,state,shortname
 45346,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45346,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45346,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-45347,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45347,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-45347,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
+45347,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45347,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+45347,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45348,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45348,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45348,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87411,9 +87410,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45352,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45352,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45353,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45353,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45353,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-45353,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
+45353,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45354,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45354,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45354,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87462,8 +87460,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45370,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45370,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45371,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45371,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45371,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45371,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45371,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45372,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45372,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87474,8 +87472,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45373,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45373,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45377,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45377,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45377,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45377,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45377,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45378,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45378,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87519,11 +87517,11 @@ zipcode,storenumber,name,address,city,state,shortname
 45389,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45390,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45390,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-45390,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45390,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+45390,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45402,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45402,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45402,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45402,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45402,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45403,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45403,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87534,12 +87532,12 @@ zipcode,storenumber,name,address,city,state,shortname
 45404,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45404,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45405,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45405,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45405,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45405,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45405,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45406,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45406,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45406,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45406,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45406,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45409,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45409,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87550,8 +87548,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45410,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45410,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45414,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45414,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45414,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45414,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45414,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45415,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45415,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -87562,8 +87560,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45416,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45416,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45417,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45417,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45417,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45417,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45417,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45418,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45418,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87590,8 +87588,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45426,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45426,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45428,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45428,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45428,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45428,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45428,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45429,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45429,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87709,18 +87707,17 @@ zipcode,storenumber,name,address,city,state,shortname
 45628,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45629,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45629,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45629,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45629,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
+45629,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45630,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45630,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45630,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-45630,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45630,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+45630,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45630,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45636,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45636,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45636,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45636,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45638,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45640,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45642,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -87734,9 +87731,7 @@ zipcode,storenumber,name,address,city,state,shortname
 45646,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45646,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45646,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-45646,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45647,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-45647,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45648,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45648,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45648,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -87776,7 +87771,6 @@ zipcode,storenumber,name,address,city,state,shortname
 45661,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45661,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45661,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-45661,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 45662,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45662,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45662,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -87797,7 +87791,6 @@ zipcode,storenumber,name,address,city,state,shortname
 45672,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45673,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45673,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-45673,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 45677,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45677,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45679,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -87815,8 +87808,8 @@ zipcode,storenumber,name,address,city,state,shortname
 45684,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45684,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 45684,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-45684,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45684,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
+45684,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 45684,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 45690,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 45690,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87856,7 +87849,6 @@ zipcode,storenumber,name,address,city,state,shortname
 45883,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46011,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46012,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-46012,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46013,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46013,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46013,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87916,8 +87908,8 @@ zipcode,storenumber,name,address,city,state,shortname
 46111,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46111,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46111,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-46113,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46113,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+46113,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46115,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46115,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46115,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87946,7 +87938,6 @@ zipcode,storenumber,name,address,city,state,shortname
 46127,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 46127,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 46127,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-46127,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 46130,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46130,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46130,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -87975,7 +87966,6 @@ zipcode,storenumber,name,address,city,state,shortname
 46142,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46142,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46142,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-46142,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 46143,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46143,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46143,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -88009,8 +87999,8 @@ zipcode,storenumber,name,address,city,state,shortname
 46150,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 46151,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46151,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-46151,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 46151,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+46151,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 46154,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46154,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46154,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -88027,9 +88017,7 @@ zipcode,storenumber,name,address,city,state,shortname
 46156,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46156,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 46156,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-46157,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46158,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-46158,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46160,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46160,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 46160,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -88081,8 +88069,8 @@ zipcode,storenumber,name,address,city,state,shortname
 46181,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46181,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 46181,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-46181,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46181,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+46181,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46181,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 46181,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 46182,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -88093,7 +88081,6 @@ zipcode,storenumber,name,address,city,state,shortname
 46182,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 46182,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 46183,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-46183,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46184,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46184,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46184,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -88110,7 +88097,6 @@ zipcode,storenumber,name,address,city,state,shortname
 46202,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46203,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46203,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-46203,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 46204,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46205,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46206,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -88127,7 +88113,6 @@ zipcode,storenumber,name,address,city,state,shortname
 46219,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 46220,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46221,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-46222,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46225,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46225,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46226,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -88160,8 +88145,8 @@ zipcode,storenumber,name,address,city,state,shortname
 46259,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 46259,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 46259,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-46259,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46259,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+46259,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 46259,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47001,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47001,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -88247,9 +88232,9 @@ zipcode,storenumber,name,address,city,state,shortname
 47020,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47020,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47020,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-47020,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47020,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47020,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+47020,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47020,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47020,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47020,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
@@ -88353,9 +88338,9 @@ zipcode,storenumber,name,address,city,state,shortname
 47038,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47038,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47038,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-47038,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47038,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47038,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+47038,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+47038,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47038,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47038,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47038,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
@@ -88388,8 +88373,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47042,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47042,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47042,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47043,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47043,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47043,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47043,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47043,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47043,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -88432,8 +88417,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47106,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47106,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47106,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47106,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47106,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47106,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47106,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47106,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47106,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
@@ -88460,8 +88445,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47111,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47111,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47111,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47111,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47111,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+47111,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47111,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47111,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47111,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
@@ -88490,8 +88475,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47115,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47115,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47115,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-47115,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47115,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47115,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47115,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47115,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47116,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
@@ -88499,8 +88484,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47116,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47116,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47116,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47117,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47117,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+47117,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47117,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47117,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47117,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
@@ -88519,9 +88504,9 @@ zipcode,storenumber,name,address,city,state,shortname
 47119,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47119,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47119,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+47119,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47119,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47119,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-47119,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47119,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47119,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47119,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -88530,11 +88515,11 @@ zipcode,storenumber,name,address,city,state,shortname
 47120,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47120,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47120,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-47120,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47120,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47120,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47120,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-47120,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47120,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+47120,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47122,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47122,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47122,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -88567,18 +88552,18 @@ zipcode,storenumber,name,address,city,state,shortname
 47125,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47125,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47125,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-47125,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47125,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47125,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47125,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47126,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47126,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47126,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47126,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47126,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47126,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47126,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47126,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-47126,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47126,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+47126,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47126,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47126,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47129,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -88624,16 +88609,15 @@ zipcode,storenumber,name,address,city,state,shortname
 47136,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47136,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47137,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47137,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47137,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
+47137,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47137,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47137,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47137,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47138,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47138,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47138,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47138,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47138,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47138,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47138,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47138,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47138,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
@@ -88644,13 +88628,11 @@ zipcode,storenumber,name,address,city,state,shortname
 47140,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47140,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47140,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-47140,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-47140,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47141,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47141,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47141,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47141,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47141,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+47141,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47141,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47141,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47141,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
@@ -88681,20 +88663,19 @@ zipcode,storenumber,name,address,city,state,shortname
 47145,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47145,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47145,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+47145,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47145,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47145,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-47145,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47147,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47147,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47147,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47147,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47147,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47147,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47147,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47147,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47147,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-47147,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47147,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-47147,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
+47147,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47150,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47150,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47150,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -88732,16 +88713,16 @@ zipcode,storenumber,name,address,city,state,shortname
 47162,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47162,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47162,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-47162,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47162,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+47162,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47162,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47162,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47163,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47163,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47163,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47163,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47163,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47163,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47163,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47163,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47163,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47163,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
@@ -88752,8 +88733,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47164,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47164,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47164,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-47164,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47164,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47164,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47164,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47164,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47164,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -88763,8 +88744,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47165,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47165,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47165,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-47165,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47165,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47165,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47165,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47165,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47165,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
@@ -88787,8 +88768,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47167,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47167,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47167,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-47167,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47167,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+47167,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47167,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47170,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47170,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -88805,8 +88786,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47172,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47172,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47172,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47172,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47172,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
+47172,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47172,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47172,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47172,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -88814,15 +88795,15 @@ zipcode,storenumber,name,address,city,state,shortname
 47172,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47175,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47175,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-47175,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47175,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+47175,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47175,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47177,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47177,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47177,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47177,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47177,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47177,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47177,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47177,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47177,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47177,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
@@ -88836,8 +88817,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47201,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47201,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47201,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47203,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47203,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47203,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47203,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47203,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47203,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -88853,11 +88834,10 @@ zipcode,storenumber,name,address,city,state,shortname
 47220,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47220,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47220,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
-47220,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47223,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47223,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-47223,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47223,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+47223,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47223,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47223,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47223,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -88867,8 +88847,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47224,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47224,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47224,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
-47224,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47224,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+47224,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47224,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47224,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47224,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
@@ -88915,8 +88895,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47231,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47231,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47231,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47231,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47231,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+47231,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47231,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47231,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47231,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
@@ -88925,8 +88905,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47232,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47232,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47232,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47232,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47232,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+47232,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47232,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47232,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47232,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
@@ -88958,8 +88938,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47243,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47243,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47243,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47243,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47243,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
+47243,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47243,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47243,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47243,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
@@ -88977,8 +88957,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47246,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47246,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47246,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-47246,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47246,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47246,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47247,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47247,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47247,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -88989,8 +88969,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47247,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47247,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47250,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-47250,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47250,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+47250,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47250,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47250,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47250,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
@@ -89074,8 +89054,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47274,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47280,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47280,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47280,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47280,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+47280,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47280,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47280,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47280,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -89102,14 +89082,13 @@ zipcode,storenumber,name,address,city,state,shortname
 47282,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
 47283,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47283,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-47283,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47283,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+47283,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47283,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47283,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47283,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47283,2051,Citation Point,1952 Stockton Way,Lexington,KY,Citation Point
 47283,1887,The Fountains at Palomar,3855 Fountainblue Ln,Lexington,KY,The Fountains at Palomar
-47283,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47302,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47302,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47302,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -89132,8 +89111,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47324,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47324,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47325,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47325,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47325,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47325,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47325,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47325,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47327,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
@@ -89153,8 +89132,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47331,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47334,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47334,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-47334,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47334,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47334,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47335,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47335,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47335,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -89184,8 +89163,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47345,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47345,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47346,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47346,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47346,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47346,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47346,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47351,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47351,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -89196,15 +89175,15 @@ zipcode,storenumber,name,address,city,state,shortname
 47352,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47352,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47353,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47353,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47353,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47353,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47353,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47353,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47353,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47353,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47354,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47354,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47354,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47354,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47354,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47355,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47355,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -89212,12 +89191,12 @@ zipcode,storenumber,name,address,city,state,shortname
 47355,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47356,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47356,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-47356,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47356,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47356,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47357,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47357,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-47357,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47357,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47357,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47358,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47358,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47358,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -89232,8 +89211,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47361,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47362,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47362,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-47362,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47362,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47362,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47367,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47367,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47367,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
@@ -89243,7 +89222,6 @@ zipcode,storenumber,name,address,city,state,shortname
 47368,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47368,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47373,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47373,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47374,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47374,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47374,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -89254,13 +89232,13 @@ zipcode,storenumber,name,address,city,state,shortname
 47380,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47381,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47381,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47382,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47382,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47382,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
+47382,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47382,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+47382,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47383,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47383,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47383,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47383,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47383,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47384,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47384,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -89280,12 +89258,12 @@ zipcode,storenumber,name,address,city,state,shortname
 47387,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47388,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47388,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
-47388,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47388,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
-47390,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
+47388,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
 47390,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47390,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
+47390,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47390,2058,Publix at Independence,5135 Jenkins Dr,Independence,KY,Independence
+47390,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47393,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47393,2057,Cold Spring Pointe,5401 Alexandria Pike,Cold Spring,KY,Cold Spring Pointe
 47393,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
@@ -89313,7 +89291,6 @@ zipcode,storenumber,name,address,city,state,shortname
 47405,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47405,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47405,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47405,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47406,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47406,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47406,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -89322,7 +89299,6 @@ zipcode,storenumber,name,address,city,state,shortname
 47408,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47408,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47408,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
-47408,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47420,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47420,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47420,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -89370,7 +89346,6 @@ zipcode,storenumber,name,address,city,state,shortname
 47437,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47438,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47441,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-47441,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47443,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47443,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47443,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
@@ -89379,7 +89354,6 @@ zipcode,storenumber,name,address,city,state,shortname
 47446,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47446,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47446,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
-47446,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47448,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47448,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47448,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
@@ -89400,8 +89374,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47452,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47452,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47452,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
-47452,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47452,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+47452,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47452,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47452,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47453,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -89457,14 +89431,14 @@ zipcode,storenumber,name,address,city,state,shortname
 47468,2055,Farmview Commons,8740 US Hwy 42,Florence,KY,Farmview Commons
 47468,2052,Triple Crown Shopping Center,430 Richwood Rd,Walton,KY,Triple Crown
 47469,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-47469,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47469,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+47469,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47469,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47469,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47470,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47470,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
-47470,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47470,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
+47470,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47470,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47471,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47471,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -89474,7 +89448,6 @@ zipcode,storenumber,name,address,city,state,shortname
 47501,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47501,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47512,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-47512,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47513,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47513,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47513,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -89501,6 +89474,7 @@ zipcode,storenumber,name,address,city,state,shortname
 47520,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47520,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47520,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+47520,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 47521,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47521,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47521,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
@@ -89524,8 +89498,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47525,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47527,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47527,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-47527,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47527,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+47527,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47527,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47528,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47528,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -89614,6 +89588,9 @@ zipcode,storenumber,name,address,city,state,shortname
 47567,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47568,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47568,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+47568,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+47568,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
+47568,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47574,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47574,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47574,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -89642,8 +89619,8 @@ zipcode,storenumber,name,address,city,state,shortname
 47579,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47579,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47580,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
-47580,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47580,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
+47580,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47580,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
 47580,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47581,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
