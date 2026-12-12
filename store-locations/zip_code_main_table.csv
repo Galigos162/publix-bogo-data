@@ -50395,6 +50395,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32940,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
 32940,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32940,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
+32940,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32940,738,Post Commons Shopping Center,4100 N Wickham Rd Ste 109,Melbourne,FL,Post Commons
 32940,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 32940,1828,Lake Washington Crossing,3200 Lake Washington Rd,Melbourne,FL,Lake Washington
@@ -50665,13 +50666,13 @@ zipcode,storenumber,name,address,city,state,shortname
 33001,1136,Oasis Plaza,2950 NE 8th St,Homestead,FL,Oasis Plaza
 33001,1029,Waterstone Plaza,3060 NE 41st Ter,Homestead,FL,Waterstone Plaza
 33001,1247,Promenade at Silver Palm,23300 SW 112th Ave,Homestead,FL,Silver Palm
+33001,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
 33001,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
 33001,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
-33001,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
-33001,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
 33001,1465,Shoppes of Cutler Bay,20951 Old Cutler Rd,Cutler Bay,FL,Cutler Bay
 33001,328,Old Cutler Town Center,20425 Old Cutler Rd,Cutler Bay,FL,Old Cutler Twn Ctr
-33001,293,Country Walk Shopping Center,13735 SW 152nd St,Miami,FL,Country Walk
+33001,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
+33001,1695,South Dade Plaza,18485 S Dixie Hwy,Cutler Bay,FL,South Dade Plaza
 33004,788,Beachway Plaza,402 E Dania Beach Blvd,Dania Beach,FL,Beachway Plaza
 33004,1454,West Lake Commons,1700 Sheridan St,Hollywood,FL,West Lake Commons
 33004,1097,The Harbor Shops,1940 Cordova Rd,Fort Lauderdale,FL,The Harbor Shops
@@ -51032,21 +51033,21 @@ zipcode,storenumber,name,address,city,state,shortname
 33033,590,Colonial Plaza Shopping Center,9510 SW 160th St,Miami,FL,Colonial Plaza
 33033,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
 33033,223,Publix Super Market,14601 S Dixie Hwy,Palmetto Bay,FL,Publix Super Market
-33034,1229,Publix At Valencia Center,1220 E Palm Dr,Homestead,FL,Valencia Center
-33034,1813,Tradewinds Plaza,101499 Overseas Hwy,Key Largo,FL,Tradewinds Plaza
 33034,510,Homestead Towne Square,891 N Homestead Blvd,Homestead,FL,Homestead Towne Square
+33034,1229,Publix At Valencia Center,1220 E Palm Dr,Homestead,FL,Valencia Center
 33034,1136,Oasis Plaza,2950 NE 8th St,Homestead,FL,Oasis Plaza
 33034,1029,Waterstone Plaza,3060 NE 41st Ter,Homestead,FL,Waterstone Plaza
-33034,1495,Islamorada,83268 Overseas Hwy,Islamorada,FL,Islamorada
-33034,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
-33034,1247,Promenade at Silver Palm,23300 SW 112th Ave,Homestead,FL,Silver Palm
-33034,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
-33034,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
 33034,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
+33034,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
+33034,657,The Shoppes of Paradise Lakes,16800 SW 88th St,Miami,FL,Paradise Lakes
+33034,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
 33034,293,Country Walk Shopping Center,13735 SW 152nd St,Miami,FL,Country Walk
-33034,1695,South Dade Plaza,18485 S Dixie Hwy,Cutler Bay,FL,South Dade Plaza
-33034,1465,Shoppes of Cutler Bay,20951 Old Cutler Rd,Cutler Bay,FL,Cutler Bay
-33034,328,Old Cutler Town Center,20425 Old Cutler Rd,Cutler Bay,FL,Old Cutler Twn Ctr
+33034,24,Hammocks Town Center,10201 Hammocks Blvd Ste 111,Miami,FL,Hammocks
+33034,1247,Promenade at Silver Palm,23300 SW 112th Ave,Homestead,FL,Silver Palm
+33034,529,Shoppes at Lago Mar,15750 SW 72nd St,Miami,FL,Lago Mar
+33034,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
+33034,889,Miller Plaza West,15755 SW 56th St,Miami,FL,Miller Plaza West
+33034,835,Plaza Del Paraiso,12100 SW 127th Ave,Miami,FL,Plaza Del Paraiso
 33035,1229,Publix At Valencia Center,1220 E Palm Dr,Homestead,FL,Valencia Center
 33035,1136,Oasis Plaza,2950 NE 8th St,Homestead,FL,Oasis Plaza
 33035,1029,Waterstone Plaza,3060 NE 41st Ter,Homestead,FL,Waterstone Plaza
@@ -51071,12 +51072,12 @@ zipcode,storenumber,name,address,city,state,shortname
 33036,1029,Waterstone Plaza,3060 NE 41st Ter,Homestead,FL,Waterstone Plaza
 33036,1247,Promenade at Silver Palm,23300 SW 112th Ave,Homestead,FL,Silver Palm
 33036,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
-33036,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
 33036,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
+33036,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
 33036,1465,Shoppes of Cutler Bay,20951 Old Cutler Rd,Cutler Bay,FL,Cutler Bay
-33036,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
 33036,328,Old Cutler Town Center,20425 Old Cutler Rd,Cutler Bay,FL,Old Cutler Twn Ctr
-33036,293,Country Walk Shopping Center,13735 SW 152nd St,Miami,FL,Country Walk
+33036,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
+33036,1695,South Dade Plaza,18485 S Dixie Hwy,Cutler Bay,FL,South Dade Plaza
 33037,1813,Tradewinds Plaza,101499 Overseas Hwy,Key Largo,FL,Tradewinds Plaza
 33037,1229,Publix At Valencia Center,1220 E Palm Dr,Homestead,FL,Valencia Center
 33037,1136,Oasis Plaza,2950 NE 8th St,Homestead,FL,Oasis Plaza
@@ -51138,10 +51139,10 @@ zipcode,storenumber,name,address,city,state,shortname
 33043,510,Homestead Towne Square,891 N Homestead Blvd,Homestead,FL,Homestead Towne Square
 33043,1136,Oasis Plaza,2950 NE 8th St,Homestead,FL,Oasis Plaza
 33043,1029,Waterstone Plaza,3060 NE 41st Ter,Homestead,FL,Waterstone Plaza
-33043,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
 33043,1247,Promenade at Silver Palm,23300 SW 112th Ave,Homestead,FL,Silver Palm
-33043,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
+33043,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
 33043,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
+33043,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
 33043,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
 33043,293,Country Walk Shopping Center,13735 SW 152nd St,Miami,FL,Country Walk
 33050,575,Publix at Marathon,5407 Overseas Hwy,Marathon,FL,Marathon
@@ -51158,7 +51159,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33050,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
 33050,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
 33050,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
-33050,293,Country Walk Shopping Center,13735 SW 152nd St,Miami,FL,Country Walk
+33050,1465,Shoppes of Cutler Bay,20951 Old Cutler Rd,Cutler Bay,FL,Cutler Bay
 33051,575,Publix at Marathon,5407 Overseas Hwy,Marathon,FL,Marathon
 33051,1495,Islamorada,83268 Overseas Hwy,Islamorada,FL,Islamorada
 33051,1813,Tradewinds Plaza,101499 Overseas Hwy,Key Largo,FL,Tradewinds Plaza
@@ -51170,8 +51171,8 @@ zipcode,storenumber,name,address,city,state,shortname
 33051,1029,Waterstone Plaza,3060 NE 41st Ter,Homestead,FL,Waterstone Plaza
 33051,1247,Promenade at Silver Palm,23300 SW 112th Ave,Homestead,FL,Silver Palm
 33051,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
-33051,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
 33051,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
+33051,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
 33051,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
 33051,1465,Shoppes of Cutler Bay,20951 Old Cutler Rd,Cutler Bay,FL,Cutler Bay
 33054,1129,Publix at Miami Lakes,15000 Miami Lakes Dr E,Miami Lakes,FL,Miami Lakes
@@ -51357,17 +51358,17 @@ zipcode,storenumber,name,address,city,state,shortname
 33070,1495,Islamorada,83268 Overseas Hwy,Islamorada,FL,Islamorada
 33070,1813,Tradewinds Plaza,101499 Overseas Hwy,Key Largo,FL,Tradewinds Plaza
 33070,1229,Publix At Valencia Center,1220 E Palm Dr,Homestead,FL,Valencia Center
-33070,1136,Oasis Plaza,2950 NE 8th St,Homestead,FL,Oasis Plaza
 33070,510,Homestead Towne Square,891 N Homestead Blvd,Homestead,FL,Homestead Towne Square
+33070,1136,Oasis Plaza,2950 NE 8th St,Homestead,FL,Oasis Plaza
 33070,1029,Waterstone Plaza,3060 NE 41st Ter,Homestead,FL,Waterstone Plaza
 33070,1247,Promenade at Silver Palm,23300 SW 112th Ave,Homestead,FL,Silver Palm
-33070,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
+33070,575,Publix at Marathon,5407 Overseas Hwy,Marathon,FL,Marathon
 33070,478,Allapattah & US 1 Shopping Center,20711 S Dixie Hwy,Miami,FL,Allapattah & US 1
+33070,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
 33070,1465,Shoppes of Cutler Bay,20951 Old Cutler Rd,Cutler Bay,FL,Cutler Bay
 33070,328,Old Cutler Town Center,20425 Old Cutler Rd,Cutler Bay,FL,Old Cutler Twn Ctr
-33070,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
+33070,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
 33070,1695,South Dade Plaza,18485 S Dixie Hwy,Cutler Bay,FL,South Dade Plaza
-33070,575,Publix at Marathon,5407 Overseas Hwy,Marathon,FL,Marathon
 33070,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
 33071,549,Lakeview Center,1400 Coral Ridge Dr,Coral Springs,FL,Lakeview Center
 33071,1834,Ramblewood Square,1285 University Dr,Coral Springs,FL,Ramblewood Square
@@ -51962,6 +51963,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33165,1467,Fountain Square,9951 W Flagler St,Miami,FL,Fountain Square
 33165,10,Flagler Park Plaza,8341 W Flagler St,Miami,FL,Flagler Park Plaza
 33165,550,Kendall Mall,9041 SW 107th Ave,Miami,FL,Kendall Mall
+33165,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33165,327,Tamiami Trail Shops,13850 SW 8th St,Miami,FL,Tamiami Trail
 33165,658,Publix at Dadeland,9105 S Dadeland Blvd,Miami,FL,Dadeland
 33165,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
@@ -52067,6 +52069,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33173,1151,Coral Way Shopping Center,8680 SW 24th St,Miami,FL,Westchester S/C
 33173,375,University Park Center North,1525 SW 107th Ave,Miami,FL,University Park
 33173,1657,Briar Bay Shopping Center,13005 SW 89th Pl,Miami,FL,Briar Bay
+33173,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33173,1803,The Crossings Shopping Village,13001 SW 112th St,Miami,FL,The Crossings
 33173,69,Higate Square,13820 SW 88th St,Miami,FL,Higate Square
 33173,1423,Publix at Pinecrest,13401 S Dixie Hwy,Pinecrest,FL,Pinecrest
@@ -52086,6 +52089,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33174,1090,Airpark Plaza,5715 NW 7th St,Miami,FL,Airpark Plaza
 33174,655,Publix at Doral Isle,10755 NW 58th St,Doral,FL,Doral Isle
 33174,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
+33174,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33175,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
 33175,1748,West Bird Center,11495 Bird Rd,Miami,FL,West Bird Center
 33175,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
@@ -52115,6 +52119,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33176,69,Higate Square,13820 SW 88th St,Miami,FL,Higate Square
 33176,1695,South Dade Plaza,18485 S Dixie Hwy,Cutler Bay,FL,South Dade Plaza
 33176,24,Hammocks Town Center,10201 Hammocks Blvd Ste 111,Miami,FL,Hammocks
+33176,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33177,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
 33177,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
 33177,293,Country Walk Shopping Center,13735 SW 152nd St,Miami,FL,Country Walk
@@ -52201,9 +52206,11 @@ zipcode,storenumber,name,address,city,state,shortname
 33182,588,Publix at The Meadows,4260 SW 152nd Ave,Miami,FL,The Meadows
 33182,1492,Doral Commons,7550 NW 104th Ave,Doral,FL,Doral Commons
 33182,1151,Coral Way Shopping Center,8680 SW 24th St,Miami,FL,Westchester S/C
+33182,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33182,1571,Publix at Downtown Doral,8455 NW 53rd Terrace,Doral,FL,Downtown Doral
 33182,889,Miller Plaza West,15755 SW 56th St,Miami,FL,Miller Plaza West
 33182,1429,Miller Road Shopping Center,9420 SW 56th St,Miami,FL,Miller Road S/C
+33183,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33183,69,Higate Square,13820 SW 88th St,Miami,FL,Higate Square
 33183,1389,Market Square,11750 SW 104th St,Miami,FL,Market Square
 33183,1803,The Crossings Shopping Village,13001 SW 112th St,Miami,FL,The Crossings
@@ -52224,6 +52231,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33184,375,University Park Center North,1525 SW 107th Ave,Miami,FL,University Park
 33184,1467,Fountain Square,9951 W Flagler St,Miami,FL,Fountain Square
 33184,588,Publix at The Meadows,4260 SW 152nd Ave,Miami,FL,The Meadows
+33184,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33184,889,Miller Plaza West,15755 SW 56th St,Miami,FL,Miller Plaza West
 33184,1151,Coral Way Shopping Center,8680 SW 24th St,Miami,FL,Westchester S/C
 33184,10,Flagler Park Plaza,8341 W Flagler St,Miami,FL,Flagler Park Plaza
@@ -52236,6 +52244,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33185,889,Miller Plaza West,15755 SW 56th St,Miami,FL,Miller Plaza West
 33185,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
 33185,529,Shoppes at Lago Mar,15750 SW 72nd St,Miami,FL,Lago Mar
+33185,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33185,327,Tamiami Trail Shops,13850 SW 8th St,Miami,FL,Tamiami Trail
 33185,657,The Shoppes of Paradise Lakes,16800 SW 88th St,Miami,FL,Paradise Lakes
 33185,69,Higate Square,13820 SW 88th St,Miami,FL,Higate Square
@@ -52256,6 +52265,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33186,550,Kendall Mall,9041 SW 107th Ave,Miami,FL,Kendall Mall
 33186,529,Shoppes at Lago Mar,15750 SW 72nd St,Miami,FL,Lago Mar
 33186,657,The Shoppes of Paradise Lakes,16800 SW 88th St,Miami,FL,Paradise Lakes
+33186,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33186,1273,Eureka Promenade,18280 SW 147th Ave,Miami,FL,Eureka Promenade
 33186,1657,Briar Bay Shopping Center,13005 SW 89th Pl,Miami,FL,Briar Bay
 33186,590,Colonial Plaza Shopping Center,9510 SW 160th St,Miami,FL,Colonial Plaza
@@ -52310,6 +52320,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33193,657,The Shoppes of Paradise Lakes,16800 SW 88th St,Miami,FL,Paradise Lakes
 33193,588,Publix at The Meadows,4260 SW 152nd Ave,Miami,FL,The Meadows
 33193,24,Hammocks Town Center,10201 Hammocks Blvd Ste 111,Miami,FL,Hammocks
+33193,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33193,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
 33193,69,Higate Square,13820 SW 88th St,Miami,FL,Higate Square
 33193,1803,The Crossings Shopping Village,13001 SW 112th St,Miami,FL,The Crossings
@@ -52325,6 +52336,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33194,588,Publix at The Meadows,4260 SW 152nd Ave,Miami,FL,The Meadows
 33194,24,Hammocks Town Center,10201 Hammocks Blvd Ste 111,Miami,FL,Hammocks
 33194,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
+33194,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33194,1062,Corsica Square,15771 SW 152nd St,Miami,FL,Corsica Square
 33194,69,Higate Square,13820 SW 88th St,Miami,FL,Higate Square
 33194,327,Tamiami Trail Shops,13850 SW 8th St,Miami,FL,Tamiami Trail
@@ -52344,6 +52356,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33196,588,Publix at The Meadows,4260 SW 152nd Ave,Miami,FL,The Meadows
 33196,1803,The Crossings Shopping Village,13001 SW 112th St,Miami,FL,The Crossings
 33196,835,Plaza Del Paraiso,12100 SW 127th Ave,Miami,FL,Plaza Del Paraiso
+33196,2104,Miller Square,13890 Sw 56th St,Miami,FL,Miller Square
 33196,238,Alegre Plaza,14630 SW 26th St,Miami,FL,Alegre Plaza
 33196,1389,Market Square,11750 SW 104th St,Miami,FL,Market Square
 33196,1108,The Shoppes at Quail Roost,20201 SW 127th Ave,Miami,FL,Quail Roost
