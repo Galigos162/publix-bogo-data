@@ -45618,8 +45618,8 @@ zipcode,storenumber,name,address,city,state,shortname
 32162,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 32162,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 32162,710,Publix at Lake Harris,27615 US Highway 27 # U,Leesburg,FL,Lake Harris
+32162,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 32162,1762,Shoppes of Lake Village,10601 US 441 Ste D,Leesburg,FL,Shoppes of Lake Village
-32162,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 32163,1507,Lake Deaton Plaza,695 Kristine Way,The Villages,FL,Lake Deaton Plaza
 32163,1155,Colony Plaza,327 Colony Blvd,The Villages,FL,Colony Plaza
 32163,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
@@ -49576,6 +49576,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32780,1563,Banana River Square,2067 N Atlantic Ave,Cocoa Beach,FL,Banana River Sq
 32780,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 32780,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
+32780,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32780,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32780,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
 32780,897,Corner Lakes Plaza,16825 E Colonial Dr,Orlando,FL,Corner Lakes Plaza
@@ -50159,6 +50160,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32899,1563,Banana River Square,2067 N Atlantic Ave,Cocoa Beach,FL,Banana River Sq
 32899,1805,Rockledge Square,1880 US Hwy 1 S,Rockledge,FL,Rockledge Square
 32899,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
+32899,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32899,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32899,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32899,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
@@ -50192,6 +50194,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32903,779,Publix at Bayside Lakes,3450 Bayside Lakes Blvd SE Unit 113,Palm Bay,FL,Bayside Lakes
 32903,1899,Heritage Square,150 Saint Johns Heritage Pkwy NW Suite 101,Palm Bay,FL,Heritage Square
 32903,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
+32903,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32904,1899,Heritage Square,150 Saint Johns Heritage Pkwy NW Suite 101,Palm Bay,FL,Heritage Square
 32904,695,Palm Crossings,145 Palm Bay Rd NE Ste 117,West Melbourne,FL,Palm Crossings
 32904,1353,Windover Square,2261 W New Haven Ave,West Melbourne,FL,Windover Square
@@ -50206,6 +50209,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32904,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32904,1688,Publix at Indialantic,700 N Miramar Ave,Indialantic,FL,Indialantic
 32904,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
+32904,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32905,424,Shoppes of Palm Bay,1150 Malabar Rd SE Ste 120,Palm Bay,FL,Shoppes of Palm Bay
 32905,704,Melbourne Shopping Center,1411 S Babcock St,Melbourne,FL,Melbourne
 32905,499,Driftwood Plaza,3830 S Highway A1A,Melbourne Beach,FL,Driftwood Plaza
@@ -50274,6 +50278,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32920,760,Cocoa Commons,2301 State Road 524 Ste 150,Cocoa,FL,Cocoa Commons
 32920,523,Indiavista Center,7325 N US Highway 1,Cocoa,FL,Indiavista Center
 32920,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
+32920,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32920,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32920,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32920,1421,Colonial Coast Crossing,2000 Cheney Hwy,Titusville,FL,Colonial Coast Cr
@@ -50286,6 +50291,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32922,1805,Rockledge Square,1880 US Hwy 1 S,Rockledge,FL,Rockledge Square
 32922,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 32922,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
+32922,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32922,523,Indiavista Center,7325 N US Highway 1,Cocoa,FL,Indiavista Center
 32922,1098,Publix Cornerstone Plaza,5645 N Atlantic Ave,Cocoa Beach,FL,Cornerstone Plaza
 32922,1563,Banana River Square,2067 N Atlantic Ave,Cocoa Beach,FL,Banana River Sq
@@ -50297,6 +50303,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32925,1214,Atlantic Plaza,1024 Highway A1A Ste 120,Satellite Beach,FL,Atlantic Plaza
 32925,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32925,1563,Banana River Square,2067 N Atlantic Ave,Cocoa Beach,FL,Banana River Sq
+32925,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32925,738,Post Commons Shopping Center,4100 N Wickham Rd Ste 109,Melbourne,FL,Post Commons
 32925,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 32925,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
@@ -50315,6 +50322,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32926,523,Indiavista Center,7325 N US Highway 1,Cocoa,FL,Indiavista Center
 32926,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 32926,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
+32926,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32926,1421,Colonial Coast Crossing,2000 Cheney Hwy,Titusville,FL,Colonial Coast Cr
 32926,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
 32926,1098,Publix Cornerstone Plaza,5645 N Atlantic Ave,Cocoa Beach,FL,Cornerstone Plaza
@@ -50333,6 +50341,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32927,1098,Publix Cornerstone Plaza,5645 N Atlantic Ave,Cocoa Beach,FL,Cornerstone Plaza
 32927,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32927,1563,Banana River Square,2067 N Atlantic Ave,Cocoa Beach,FL,Banana River Sq
+32927,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32927,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
 32927,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32927,897,Corner Lakes Plaza,16825 E Colonial Dr,Orlando,FL,Corner Lakes Plaza
@@ -50342,6 +50351,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32931,1805,Rockledge Square,1880 US Hwy 1 S,Rockledge,FL,Rockledge Square
 32931,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 32931,893,Merritt Island,1850 N Courtenay Pkwy,Merritt Island,FL,Merritt Island
+32931,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32931,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32931,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32931,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
@@ -50359,6 +50369,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32934,1058,Indian Harbour Place,270 E Eau Gallie Blvd,Indian Harbour Beach,FL,Indian Harbour
 32934,695,Palm Crossings,145 Palm Bay Rd NE Ste 117,West Melbourne,FL,Palm Crossings
 32934,1214,Atlantic Plaza,1024 Highway A1A Ste 120,Satellite Beach,FL,Atlantic Plaza
+32934,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32934,1688,Publix at Indialantic,700 N Miramar Ave,Indialantic,FL,Indialantic
 32934,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32934,1899,Heritage Square,150 Saint Johns Heritage Pkwy NW Suite 101,Palm Bay,FL,Heritage Square
@@ -50374,6 +50385,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32935,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32935,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
 32935,695,Palm Crossings,145 Palm Bay Rd NE Ste 117,West Melbourne,FL,Palm Crossings
+32935,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32935,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32935,424,Shoppes of Palm Bay,1150 Malabar Rd SE Ste 120,Palm Bay,FL,Shoppes of Palm Bay
 32935,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
@@ -50387,6 +50399,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32937,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32937,1353,Windover Square,2261 W New Haven Ave,West Melbourne,FL,Windover Square
 32937,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
+32937,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32937,695,Palm Crossings,145 Palm Bay Rd NE Ste 117,West Melbourne,FL,Palm Crossings
 32937,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32937,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
@@ -50472,6 +50485,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32952,1805,Rockledge Square,1880 US Hwy 1 S,Rockledge,FL,Rockledge Square
 32952,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 32952,1098,Publix Cornerstone Plaza,5645 N Atlantic Ave,Cocoa Beach,FL,Cornerstone Plaza
+32952,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32952,893,Merritt Island,1850 N Courtenay Pkwy,Merritt Island,FL,Merritt Island
 32952,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32952,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
@@ -50491,12 +50505,14 @@ zipcode,storenumber,name,address,city,state,shortname
 32953,1421,Colonial Coast Crossing,2000 Cheney Hwy,Titusville,FL,Colonial Coast Cr
 32953,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 32953,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
+32953,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32953,1358,St John's Plaza,3275 Garden St,Titusville,FL,St John's Plaza
 32953,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32953,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
 32953,1214,Atlantic Plaza,1024 Highway A1A Ste 120,Satellite Beach,FL,Atlantic Plaza
 32955,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 32955,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
+32955,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32955,1805,Rockledge Square,1880 US Hwy 1 S,Rockledge,FL,Rockledge Square
 32955,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
 32955,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
@@ -50534,6 +50550,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32959,1098,Publix Cornerstone Plaza,5645 N Atlantic Ave,Cocoa Beach,FL,Cornerstone Plaza
 32959,1563,Banana River Square,2067 N Atlantic Ave,Cocoa Beach,FL,Banana River Sq
 32959,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
+32959,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 32959,1358,St John's Plaza,3275 Garden St,Titusville,FL,St John's Plaza
 32959,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 32959,1832,Addison Center at Viera,7655 Stadium Pkwy,Melbourne,FL,Addison Center
@@ -51114,7 +51131,6 @@ zipcode,storenumber,name,address,city,state,shortname
 33040,1495,Islamorada,83268 Overseas Hwy,Islamorada,FL,Islamorada
 33040,1655,Shops of Marco,175 S Barfield Dr,Marco Island,FL,Shops of Marco
 33040,622,Marco Town Center,1089 N Collier Blvd Ste 401,Marco Island,FL,Marco Town Center
-33040,1813,Tradewinds Plaza,101499 Overseas Hwy,Key Largo,FL,Tradewinds Plaza
 33042,500,Searstown Shopping Center,3316 N Roosevelt Blvd,Key West,FL,Searstown
 33042,1445,Key Plaza Shopping Center,1112 Key Plaza,Key West,FL,Key Plaza
 33042,575,Publix at Marathon,5407 Overseas Hwy,Marathon,FL,Marathon
@@ -53722,9 +53738,9 @@ zipcode,storenumber,name,address,city,state,shortname
 33521,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
 33521,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 33521,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
+33521,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 33521,1762,Shoppes of Lake Village,10601 US 441 Ste D,Leesburg,FL,Shoppes of Lake Village
 33521,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
-33521,1535,Tavares Crossroads,2042 State Rd 19,Tavares,FL,Tavares Crossroads
 33523,1742,The Market at Mirada,30841 Mirada Blvd,San Antonio,FL,Market at Mirada
 33523,1496,The Shoppes of Dade City,11830 US Hwy 301,Dade City,FL,Shoppes/Dade City
 33523,1877,Innovation Springs,32265 Overpass Rd,Wesley Chapel,FL,Innovation Springs
@@ -53805,6 +53821,7 @@ zipcode,storenumber,name,address,city,state,shortname
 33538,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
 33538,1741,Magnolia Plaza,2135 Everglades Ln,The Villages,FL,Magnolia Plaza
 33538,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
+33538,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 33538,1507,Lake Deaton Plaza,695 Kristine Way,The Villages,FL,Lake Deaton Plaza
 33538,1155,Colony Plaza,327 Colony Blvd,The Villages,FL,Colony Plaza
 33538,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
@@ -53814,7 +53831,6 @@ zipcode,storenumber,name,address,city,state,shortname
 33538,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 33538,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 33538,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
-33538,815,Palm Plaza,717 N 14th St,Leesburg,FL,Palm Plaza
 33540,1245,Zephyr Commons,7838 Gall Blvd,Zephyrhills,FL,Zephyr Commons
 33540,1496,The Shoppes of Dade City,11830 US Hwy 301,Dade City,FL,Shoppes/Dade City
 33540,1196,Summertree Plaza,32765 Eiland Blvd,Zephyrhills,FL,Summertree Plaza
@@ -57905,11 +57921,11 @@ zipcode,storenumber,name,address,city,state,shortname
 34420,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34420,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 34420,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
+34420,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34420,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34420,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34420,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
 34420,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
-34420,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34428,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34428,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34428,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
@@ -58208,8 +58224,8 @@ zipcode,storenumber,name,address,city,state,shortname
 34472,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34472,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34472,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
+34472,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34472,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
-34472,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34473,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34473,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34473,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
@@ -58335,6 +58351,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34484,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
 34484,1487,Grand Traverse Plaza,2925 Traverse Trl,The Villages,FL,Grand Traverse
 34484,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
+34484,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34484,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34484,447,La Plaza Grande West,1120 Bichara Blvd,Lady Lake,FL,La Plaza Grande West
 34484,1155,Colony Plaza,327 Colony Blvd,The Villages,FL,Colony Plaza
@@ -58344,7 +58361,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34484,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34484,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34484,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
-34484,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 34487,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34487,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
 34487,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
@@ -58374,7 +58390,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34488,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34488,447,La Plaza Grande West,1120 Bichara Blvd,Lady Lake,FL,La Plaza Grande West
 34488,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
-34488,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34488,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34491,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34491,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34491,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
@@ -58382,6 +58398,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34491,447,La Plaza Grande West,1120 Bichara Blvd,Lady Lake,FL,La Plaza Grande West
 34491,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34491,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
+34491,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34491,1155,Colony Plaza,327 Colony Blvd,The Villages,FL,Colony Plaza
 34491,1487,Grand Traverse Plaza,2925 Traverse Trl,The Villages,FL,Grand Traverse
 34491,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
@@ -58389,7 +58406,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34491,1507,Lake Deaton Plaza,695 Kristine Way,The Villages,FL,Lake Deaton Plaza
 34491,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 34491,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
-34491,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34498,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34498,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34498,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
@@ -59295,6 +59311,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34773,1398,Stadium Corners at Viera,5380 Stadium Pkwy Ste 100,Rockledge,FL,Stadium Corners
 34773,1216,Crosscreek Village,3372 Canoe Creek Rd,Saint Cloud,FL,Crosscreek Village
 34773,1850,Cornerstone at Narcoossee,2895 N Narcoossee Rd,Saint Cloud,FL,Cornerstone at Narcoossee
+34773,2089,Publix at Viera Promenade,5595 Murrell Rd,Melbourne,FL,Viera Promenade
 34773,467,Suntree Square,7777 N Wickham Rd,Melbourne,FL,Suntree Square
 34773,784,Rockledge Crossing,3820 Murrell Rd,Rockledge,FL,Rockledge Crossing
 34773,1899,Heritage Square,150 Saint Johns Heritage Pkwy NW Suite 101,Palm Bay,FL,Heritage Square
@@ -59315,10 +59332,10 @@ zipcode,storenumber,name,address,city,state,shortname
 34785,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34785,815,Palm Plaza,717 N 14th St,Leesburg,FL,Palm Plaza
 34785,710,Publix at Lake Harris,27615 US Highway 27 # U,Leesburg,FL,Lake Harris
+34785,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34785,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34785,1762,Shoppes of Lake Village,10601 US 441 Ste D,Leesburg,FL,Shoppes of Lake Village
 34785,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
-34785,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34786,133,The Grove,4870 S Apopka Vineland Rd,Orlando,FL,The Grove
 34786,1106,Cornerstone at Summerport,13450 Summerport Village Pkwy,Windermere,FL,Summerport
 34786,1396,Lakeside Village Center,7880 Winter Garden Vineland Rd,Windermere,FL,Lakeside Village
@@ -89671,6 +89688,7 @@ zipcode,storenumber,name,address,city,state,shortname
 47596,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
 47597,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47597,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+47597,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47598,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47598,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47598,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
@@ -89713,17 +89731,16 @@ zipcode,storenumber,name,address,city,state,shortname
 47630,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47630,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 47630,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
-47630,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 47630,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
-47630,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
+47630,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
 47631,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47633,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47634,2053,Gateway Commons,3370 Hayden Rd,Owensboro,KY,Gateway Commons
 47634,2059,The Shops at Pear Orchard,1311 Pear Orchard Rd Suite 100,Elizabethtown,KY,Pear Orchard
 47634,1425,Shoppes at Peachers Mill,1490 Tiny Town Rd,Clarksville,TN,Peachers Mill
 47634,1847,Publix at Marshall Commons,10005 Ballardsville Rd,Louisville,KY,Marshall Commons
-47634,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 47634,1846,Terra Crossing,2500 Terra Crossing Blvd,Louisville,KY,Terra Crossing
+47634,1802,Walker Farms Shopping Center,2300 Trenton Rd,Clarksville,TN,Walker Farms
 47634,2050,Publix at Flat Rock,150 Flat Rock Rd,Louisville,KY,Flat Rock
 47634,1648,Sango Square,920 Hwy 76,Clarksville,TN,Sango Square
 47634,1392,Madison Street Commons,1771 Madison St,Clarksville,TN,Madison Street
