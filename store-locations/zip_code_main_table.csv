@@ -45841,10 +45841,10 @@ zipcode,storenumber,name,address,city,state,shortname
 32192,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 32192,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 32192,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+32192,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 32192,1038,Williston Plaza,5200 SW 34th St,Gainesville,FL,Williston Plaza
 32192,1312,Butler Plaza West,3930 SW Archer Rd,Gainesville,FL,Butler Plaza West
 32192,680,Esplanade at Butler Plaza,3100 SW 35th Blvd,Gainesville,FL,Butler Plaza
-32192,1560,Publix at University Village Market,203 NW 13th St,Gainesville,FL,University Vlg Mkt
 32193,727,Town & Country Shopping Center,171 Town and Country Dr,Palatka,FL,Town and Country
 32193,1339,Belle Terre Crossings,4950 Belle Terre Pkwy,Palm Coast,FL,Belle Terre Cr
 32193,1138,Publix at Palm Coast Town Center,800 Belle Terre Pkwy,Palm Coast,FL,Palm Coast Twn Ctr
@@ -48526,10 +48526,10 @@ zipcode,storenumber,name,address,city,state,shortname
 32617,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 32617,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 32617,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+32617,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 32617,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 32617,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
 32617,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
-32617,447,La Plaza Grande West,1120 Bichara Blvd,Lady Lake,FL,La Plaza Grande West
 32618,527,Tower Square,5801 SW 75th St,Gainesville,FL,Tower Square
 32618,1111,Publix Market Square,2755 SW 91st St,Gainesville,FL,Market Square
 32618,690,Publix at Steeplechase,14130 W Newberry Rd,Newberry,FL,Steeplechase
@@ -48837,6 +48837,7 @@ zipcode,storenumber,name,address,city,state,shortname
 32668,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 32668,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 32668,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
+32668,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 32668,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
 32668,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 32668,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
@@ -48844,7 +48845,6 @@ zipcode,storenumber,name,address,city,state,shortname
 32668,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 32668,1038,Williston Plaza,5200 SW 34th St,Gainesville,FL,Williston Plaza
 32668,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
-32668,1312,Butler Plaza West,3930 SW Archer Rd,Gainesville,FL,Butler Plaza West
 32669,2012,Market at Newberry Farms,24100 W Newberry Rd Ste 10,Newberry,FL,Newberry Farms
 32669,690,Publix at Steeplechase,14130 W Newberry Rd,Newberry,FL,Steeplechase
 32669,1111,Publix Market Square,2755 SW 91st St,Gainesville,FL,Market Square
@@ -57933,6 +57933,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34428,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
 34428,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34428,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34428,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34428,1198,The Shoppes at Glen Lakes,9595 Commercial Way,Weeki Wachee,FL,Glen Lakes
 34428,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34428,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
@@ -57940,7 +57941,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34428,457,Lakewood Plaza,4365 Commercial Way,Spring Hill,FL,Lakewood Plaza
 34428,1132,Brooksville Square,19390 Cortez Blvd,Brooksville,FL,Brooksville Square
 34428,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
-34428,813,Mariner Commons,4158 Mariner Blvd,Spring Hill,FL,Mariner Commons
 34429,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34429,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34429,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
@@ -57954,8 +57954,8 @@ zipcode,storenumber,name,address,city,state,shortname
 34429,1871,Hernando West Plaza,1400 Pinehurst Dr,Spring Hill,FL,Hernando West Plaza
 34429,630,Publix at Barclay,14371 Spring Hill Dr,Spring Hill,FL,Barclay Crossing
 34429,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34429,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34429,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
-34429,2095,Publix at Seven Hills,160 Mariner Blvd,Spring Hill,FL,Seven Hills
 34431,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34431,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34431,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
@@ -57963,6 +57963,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34431,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34431,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34431,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
+34431,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34431,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 34431,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34431,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
@@ -57970,10 +57971,10 @@ zipcode,storenumber,name,address,city,state,shortname
 34431,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
 34431,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
 34431,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
-34431,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34432,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34432,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34432,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
+34432,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34432,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34432,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34432,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
@@ -57985,7 +57986,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34432,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34432,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34432,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
-34432,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34433,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34433,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34433,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
@@ -57993,6 +57993,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34433,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34433,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34433,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
+34433,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34433,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34433,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34433,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
@@ -58000,12 +58001,12 @@ zipcode,storenumber,name,address,city,state,shortname
 34433,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34433,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34433,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
-34433,1198,The Shoppes at Glen Lakes,9595 Commercial Way,Weeki Wachee,FL,Glen Lakes
 34434,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34434,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34434,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34434,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34434,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34434,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34434,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34434,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34434,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
@@ -58015,7 +58016,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34434,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34434,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34434,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
-34434,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34436,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34436,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34436,1132,Brooksville Square,19390 Cortez Blvd,Brooksville,FL,Brooksville Square
@@ -58027,14 +58027,15 @@ zipcode,storenumber,name,address,city,state,shortname
 34436,1198,The Shoppes at Glen Lakes,9595 Commercial Way,Weeki Wachee,FL,Glen Lakes
 34436,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
 34436,1507,Lake Deaton Plaza,695 Kristine Way,The Villages,FL,Lake Deaton Plaza
+34436,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34436,630,Publix at Barclay,14371 Spring Hill Dr,Spring Hill,FL,Barclay Crossing
 34436,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34436,813,Mariner Commons,4158 Mariner Blvd,Spring Hill,FL,Mariner Commons
-34436,1155,Colony Plaza,327 Colony Blvd,The Villages,FL,Colony Plaza
 34442,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34442,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34442,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34442,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
+34442,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34442,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34442,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34442,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
@@ -58045,12 +58046,12 @@ zipcode,storenumber,name,address,city,state,shortname
 34442,1487,Grand Traverse Plaza,2925 Traverse Trl,The Villages,FL,Grand Traverse
 34442,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34442,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
-34442,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34445,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34445,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34445,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34445,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34445,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34445,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34445,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34445,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34445,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
@@ -58060,7 +58061,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34445,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34445,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34445,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
-34445,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34446,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
 34446,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34446,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
@@ -58075,7 +58075,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34446,2095,Publix at Seven Hills,160 Mariner Blvd,Spring Hill,FL,Seven Hills
 34446,1282,Shoppes at Avalon,13455 County Line Rd,Spring Hill,FL,Shoppes at Avalon
 34446,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
-34446,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34446,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34448,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34448,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
 34448,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
@@ -58100,14 +58100,15 @@ zipcode,storenumber,name,address,city,state,shortname
 34449,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34449,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34449,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
+34449,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34449,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
 34449,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 34449,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34449,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
 34449,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
-34449,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34450,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34450,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
+34450,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34450,1487,Grand Traverse Plaza,2925 Traverse Trl,The Villages,FL,Grand Traverse
 34450,1741,Magnolia Plaza,2135 Everglades Ln,The Villages,FL,Magnolia Plaza
 34450,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
@@ -58120,7 +58121,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34450,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
 34450,1155,Colony Plaza,327 Colony Blvd,The Villages,FL,Colony Plaza
 34450,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
-34450,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34452,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34452,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34452,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
@@ -58129,15 +58129,16 @@ zipcode,storenumber,name,address,city,state,shortname
 34452,1132,Brooksville Square,19390 Cortez Blvd,Brooksville,FL,Brooksville Square
 34452,1198,The Shoppes at Glen Lakes,9595 Commercial Way,Weeki Wachee,FL,Glen Lakes
 34452,630,Publix at Barclay,14371 Spring Hill Dr,Spring Hill,FL,Barclay Crossing
+34452,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34452,813,Mariner Commons,4158 Mariner Blvd,Spring Hill,FL,Mariner Commons
 34452,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34452,1487,Grand Traverse Plaza,2925 Traverse Trl,The Villages,FL,Grand Traverse
 34452,1741,Magnolia Plaza,2135 Everglades Ln,The Villages,FL,Magnolia Plaza
 34452,457,Lakewood Plaza,4365 Commercial Way,Spring Hill,FL,Lakewood Plaza
 34452,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
-34452,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
 34453,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34453,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
+34453,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34453,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34453,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34453,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
@@ -58150,7 +58151,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34453,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
 34453,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34453,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
-34453,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34461,518,Springs Plaza,3942 S Suncoast Blvd,Homosassa,FL,Springs Plaza
 34461,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34461,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
@@ -58159,13 +58159,13 @@ zipcode,storenumber,name,address,city,state,shortname
 34461,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34461,1198,The Shoppes at Glen Lakes,9595 Commercial Way,Weeki Wachee,FL,Glen Lakes
 34461,1132,Brooksville Square,19390 Cortez Blvd,Brooksville,FL,Brooksville Square
+34461,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34461,813,Mariner Commons,4158 Mariner Blvd,Spring Hill,FL,Mariner Commons
 34461,630,Publix at Barclay,14371 Spring Hill Dr,Spring Hill,FL,Barclay Crossing
 34461,457,Lakewood Plaza,4365 Commercial Way,Spring Hill,FL,Lakewood Plaza
 34461,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34461,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34461,1282,Shoppes at Avalon,13455 County Line Rd,Spring Hill,FL,Shoppes at Avalon
-34461,1871,Hernando West Plaza,1400 Pinehurst Dr,Spring Hill,FL,Hernando West Plaza
 34465,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34465,797,Crystal Springs Shopping Center,6760 W Gulf To Lake Hwy,Crystal River,FL,Crystal Springs
 34465,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
@@ -58173,6 +58173,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34465,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34465,1193,Shoppes of Sugarmill Woods,9525 S Suncoast Blvd,Homosassa,FL,Sugarmill Woods
 34465,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34465,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34465,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34465,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34465,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
@@ -58180,7 +58181,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34465,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
 34465,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34465,1132,Brooksville Square,19390 Cortez Blvd,Brooksville,FL,Brooksville Square
-34465,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34470,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34470,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
 34470,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
@@ -58192,10 +58192,10 @@ zipcode,storenumber,name,address,city,state,shortname
 34470,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34470,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34470,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34470,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34470,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34470,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
 34470,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
-34470,447,La Plaza Grande West,1120 Bichara Blvd,Lady Lake,FL,La Plaza Grande West
 34471,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34471,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
 34471,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
@@ -58207,10 +58207,10 @@ zipcode,storenumber,name,address,city,state,shortname
 34471,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34471,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34471,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34471,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34471,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34471,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34471,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
-34471,447,La Plaza Grande West,1120 Bichara Blvd,Lady Lake,FL,La Plaza Grande West
 34472,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34472,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34472,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
@@ -58226,6 +58226,7 @@ zipcode,storenumber,name,address,city,state,shortname
 34472,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34472,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34472,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
+34473,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34473,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34473,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34473,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
@@ -58240,7 +58241,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34473,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
 34473,1487,Grand Traverse Plaza,2925 Traverse Trl,The Villages,FL,Grand Traverse
 34473,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
-34473,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34474,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34474,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 34474,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
@@ -58250,12 +58250,12 @@ zipcode,storenumber,name,address,city,state,shortname
 34474,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
 34474,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34474,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
+34474,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34474,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34474,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34474,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34474,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34474,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
-34474,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
 34475,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
 34475,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
 34475,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
@@ -58267,13 +58267,14 @@ zipcode,storenumber,name,address,city,state,shortname
 34475,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34475,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34475,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
+34475,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34475,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34475,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34475,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
-34475,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34476,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34476,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34476,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34476,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34476,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 34476,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34476,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
@@ -58285,7 +58286,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34476,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34476,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34476,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
-34476,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
 34479,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
 34479,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34479,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
@@ -58297,10 +58297,10 @@ zipcode,storenumber,name,address,city,state,shortname
 34479,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34479,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34479,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
+34479,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34479,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34479,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
 34479,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
-34479,447,La Plaza Grande West,1120 Bichara Blvd,Lady Lake,FL,La Plaza Grande West
 34480,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34480,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34480,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
@@ -58309,17 +58309,18 @@ zipcode,storenumber,name,address,city,state,shortname
 34480,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34480,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34480,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
+34480,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34480,1750,Pearl Britain Plaza,2655 NE 35th St,Ocala,FL,Pearl Britain Plaza
 34480,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34480,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34480,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
 34480,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34480,1581,Spanish Plaines Shopping Center,1566 Bella Cruz Dr,The Villages,FL,Spanish Plaines
-34480,447,La Plaza Grande West,1120 Bichara Blvd,Lady Lake,FL,La Plaza Grande West
 34481,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34481,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34481,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34481,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
+34481,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34481,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
 34481,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34481,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
@@ -58330,7 +58331,6 @@ zipcode,storenumber,name,address,city,state,shortname
 34481,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34481,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34481,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
-34481,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34482,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
 34482,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34482,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
@@ -58340,12 +58340,12 @@ zipcode,storenumber,name,address,city,state,shortname
 34482,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
 34482,61,Forty East Shopping Center,3450 E Silver Springs Blvd,Ocala,FL,Forty East
 34482,1289,Park View Commons,3035 SE Maricamp Rd,Ocala,FL,Park View Commons
+34482,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34482,1616,Rainbow Square Shopping Center,11352 N Williams St Ste 400,Dunnellon,FL,Rainbow Square
 34482,1747,Belleview Regional Shopping Center,10301 S US Hwy 441,Belleview,FL,Belleview
 34482,733,Heather Island Plaza,7578 SE Maricamp Rd Ste 100,Ocala,FL,Heather Island
 34482,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34482,1038,Williston Plaza,5200 SW 34th St,Gainesville,FL,Williston Plaza
-34482,475,Shoppes of Citrus Hills,2685 N Forest Ridge Blvd,Hernando,FL,Citrus Hills
 34484,1080,Southern Trace Plaza,3475 Wedgewood Ln,The Villages,FL,Southern Trace
 34484,4,Mulberry Grove Plaza Shopping Center,8780 SE 165th Mulberry Ln,The Villages,FL,Mulberry Grove
 34484,1705,Trailwinds Village,5810 Seven Mile Dr,Wildwood,FL,Trailwinds Village
@@ -58414,13 +58414,13 @@ zipcode,storenumber,name,address,city,state,shortname
 34498,1448,Publix Plaza Inverness,1012 West Main Street,Inverness,FL,Plaza Inverness
 34498,1201,Canopy Oak Center,8075 SW Highway 200 Unit 111,Ocala,FL,Canopy Oak S/C
 34498,1820,Cherrywood Market,9570 SW 62nd Avenue Rd,Ocala,FL,Cherrywood Market
+34498,2147,Diamond A Shopping Center,5201 SW Highway 484 Unit 1,Ocala,FL,Diamond A Shopping Center
 34498,856,Heath Brook Commons,5400 SW College Rd Ste 200,Ocala,FL,Heath Brook
 34498,1198,The Shoppes at Glen Lakes,9595 Commercial Way,Weeki Wachee,FL,Glen Lakes
 34498,1365,The Shops at Foxwood,2765 NW 49th Ave Ste 301,Ocala,FL,Shops at Foxwood
 34498,1477,Grand Oaks Town Center,2575 SW 42nd St Ste 100,Ocala,FL,Grand Oaks Twn Ctr
 34498,1844,Churchill Square,303 SE 17th St Unit 201,Ocala,FL,Churchill Square
 34498,457,Lakewood Plaza,4365 Commercial Way,Spring Hill,FL,Lakewood Plaza
-34498,813,Mariner Commons,4158 Mariner Blvd,Spring Hill,FL,Mariner Commons
 34601,1132,Brooksville Square,19390 Cortez Blvd,Brooksville,FL,Brooksville Square
 34601,630,Publix at Barclay,14371 Spring Hill Dr,Spring Hill,FL,Barclay Crossing
 34601,1198,The Shoppes at Glen Lakes,9595 Commercial Way,Weeki Wachee,FL,Glen Lakes
